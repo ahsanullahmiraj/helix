@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Fault detection and recovery (C1 has no checks).}
+\label{tab:faults}
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+dataset & scenario & condition & runs & detected & param\_corrected & recovered & direction\_ok & terminal\_rec & ari & retries \\
+\midrule
+pancreas & bad\_resolution & C1 & 1 & - & 0\% & 0\% & 100\% & 0.50 & 0.46 & 0.00 \\
+pancreas & bad\_resolution & C2 & 3 & 100\% & 0\% & 0\% & 100\% & 0.50 & 0.46 & 0.00 \\
+pancreas & bad\_resolution & C3 & 3 & 100\% & 100\% & 100\% & 100\% & 1.00 & 0.66 & 2.00 \\
+pancreas & harsh\_qc & C1 & 1 & - & 0\% & 0\% & 100\% & 0.50 & 0.32 & 0.00 \\
+pancreas & harsh\_qc & C2 & 3 & 100\% & 0\% & 0\% & 100\% & 0.50 & 0.32 & 0.00 \\
+pancreas & harsh\_qc & C3 & 3 & 100\% & 100\% & 100\% & 100\% & 1.00 & 0.45 & 2.00 \\
+pancreas & wrong\_root & C1 & 1 & - & 0\% & 0\% & 0\% & 0.50 & 0.45 & 0.00 \\
+pancreas & wrong\_root & C2 & 3 & 100\% & 0\% & 0\% & 0\% & 0.50 & 0.45 & 0.00 \\
+pancreas & wrong\_root & C3 & 3 & 100\% & 100\% & 100\% & 100\% & 1.00 & 0.45 & 2.00 \\
+paul15 & bad\_resolution & C1 & 1 & - & 0\% & 0\% & - & - & 0.17 & 0.00 \\
+paul15 & bad\_resolution & C2 & 3 & 100\% & 0\% & 0\% & - & - & 0.17 & 0.00 \\
+paul15 & bad\_resolution & C3 & 3 & 100\% & 100\% & 67\% & 100\% & 0.78 & 0.31 & 6.33 \\
+paul15 & harsh\_qc & C1 & 1 & - & 0\% & 0\% & - & - & 0.32 & 0.00 \\
+paul15 & harsh\_qc & C2 & 3 & 100\% & 0\% & 0\% & - & - & 0.32 & 0.00 \\
+paul15 & harsh\_qc & C3 & 3 & 100\% & 100\% & 0\% & 100\% & 0.00 & 0.30 & 8.00 \\
+paul15 & wrong\_root & C1 & 1 & - & 0\% & 0\% & 0\% & 0.33 & 0.38 & 0.00 \\
+paul15 & wrong\_root & C2 & 3 & 100\% & 0\% & 0\% & 0\% & 0.33 & 0.38 & 0.00 \\
+paul15 & wrong\_root & C3 & 3 & 100\% & 100\% & 100\% & 100\% & 0.89 & 0.30 & 5.00 \\
+\bottomrule
+\end{tabular}
+\end{table}

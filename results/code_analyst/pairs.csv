@@ -1,0 +1,301 @@
+task,fate,tf,value,ref,match,run
+driver_dynamics,Epsilon,Irf5,-0.363682,-0.3636816149250402,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Epsilon,Etv4,-0.243529,-0.24352941176470586,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Epsilon,Esrrg,0.016018,0.01601809954751131,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Epsilon,Rest,-0.227873,-0.2278733031674208,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Epsilon,Jund,-0.194842,-0.194841628959276,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Delta,Irf5,-0.204517,-0.20451675759187235,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Delta,Kdm5a,-0.329654,-0.3296536796536797,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Delta,Esrrg,0.063492,0.06349206349206349,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Delta,Bhlha15,-0.13456,-0.1345598845598846,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Delta,Etv4,-0.073882,-0.0738816738816739,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Beta,Zfp236,0.449932,0.44993249633051324,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Beta,Klf11,0.224078,0.22407800616733167,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Beta,Hcfc1,-0.101424,-0.10142432327696714,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Beta,Mnx1,0.524217,0.5242173220166559,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Beta,Snai1,0.473232,0.47323223177071283,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Alpha,Tcf7l2,-0.247261,-0.24726077961279605,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Alpha,Smarca5,-0.12078,-0.12077982282058161,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Alpha,Runx2,-0.171328,-0.1713278370433474,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Alpha,Pitx2,0.162417,0.16241694068956586,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Alpha,Arx,0.151144,0.15114444207817357,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Epsilon,Irf5,-0.251483,-0.25148256130790214,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Epsilon,Etv4,-1.786422,-1.786422070844687,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Epsilon,Esrrg,-0.722053,-0.7220528701180744,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Epsilon,Rest,-2.308451,-2.3084507729336967,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Epsilon,Jund,-0.974293,-0.9742931625885559,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Delta,Irf5,-2.103429,-2.1034292279745683,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Delta,Kdm5a,0.393723,0.3937231889191646,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Delta,Esrrg,-1.716028,-1.7160276367847414,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Delta,Bhlha15,-0.085213,-0.08521334514078116,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Delta,Etv4,-2.329298,-2.3292984041780205,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Beta,Zfp236,6.997911,6.997911173660309,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Beta,Klf11,5.110726,5.110725685722071,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Beta,Hcfc1,0.113267,0.11326747574931906,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Beta,Mnx1,10.300117,10.300117187102634,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Beta,Snai1,3.541812,3.5418124713896457,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Alpha,Tcf7l2,-0.146467,-0.14646722615803798,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Alpha,Smarca5,0.175987,0.175987189373297,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Alpha,Runx2,-1.38678,-1.3867802144050865,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Alpha,Pitx2,0.079587,0.07958688283378756,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_specificity,Alpha,Arx,3.277813,3.2778128528610364,True,20261118-020238_pancreas_code_eval_v2_r1
+driver_dynamics,Epsilon,Irf5,-0.363682,-0.3636816149250402,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Epsilon,Etv4,-0.243529,-0.24352941176470586,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Epsilon,Esrrg,0.016018,0.01601809954751131,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Epsilon,Rest,-0.227873,-0.2278733031674208,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Epsilon,Jund,-0.194842,-0.194841628959276,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Delta,Irf5,-0.204517,-0.20451675759187235,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Delta,Kdm5a,-0.329654,-0.3296536796536797,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Delta,Esrrg,0.063492,0.06349206349206349,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Delta,Bhlha15,-0.13456,-0.1345598845598846,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Delta,Etv4,-0.073882,-0.0738816738816739,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Beta,Zfp236,0.449932,0.44993249633051324,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Beta,Klf11,0.224078,0.22407800616733167,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Beta,Hcfc1,-0.101424,-0.10142432327696714,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Beta,Mnx1,0.524217,0.5242173220166559,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Beta,Snai1,0.473232,0.47323223177071283,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Alpha,Tcf7l2,-0.247261,-0.24726077961279605,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Alpha,Smarca5,-0.12078,-0.12077982282058161,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Alpha,Runx2,-0.171328,-0.1713278370433474,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Alpha,Pitx2,0.162417,0.16241694068956586,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Alpha,Arx,0.151144,0.15114444207817357,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Epsilon,Irf5,-0.251483,-0.25148256130790214,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Epsilon,Etv4,-1.786422,-1.786422070844687,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Epsilon,Esrrg,-0.722053,-0.7220528701180744,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Epsilon,Rest,-2.308451,-2.3084507729336967,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Epsilon,Jund,-0.974293,-0.9742931625885559,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Delta,Irf5,-2.103429,-2.1034292279745683,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Delta,Kdm5a,0.393723,0.3937231889191646,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Delta,Esrrg,-1.716028,-1.7160276367847414,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Delta,Bhlha15,-0.085213,-0.08521334514078116,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Delta,Etv4,-2.329298,-2.3292984041780205,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Beta,Zfp236,6.997911,6.997911173660309,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Beta,Klf11,5.110726,5.110725685722071,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Beta,Hcfc1,0.113267,0.11326747574931906,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Beta,Mnx1,10.300117,10.300117187102634,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Beta,Snai1,3.541812,3.5418124713896457,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Alpha,Tcf7l2,-0.146467,-0.14646722615803798,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Alpha,Smarca5,0.175987,0.175987189373297,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Alpha,Runx2,-1.38678,-1.3867802144050865,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Alpha,Pitx2,0.079587,0.07958688283378756,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_specificity,Alpha,Arx,3.277813,3.2778128528610364,True,20261118-020539_pancreas_code_eval_v2_r2
+driver_dynamics,Epsilon,Irf5,-0.363682,-0.3636816149250402,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Epsilon,Etv4,-0.243529,-0.24352941176470586,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Epsilon,Esrrg,0.016018,0.01601809954751131,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Epsilon,Rest,-0.227873,-0.2278733031674208,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Epsilon,Jund,-0.194842,-0.194841628959276,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Delta,Irf5,-0.204517,-0.20451675759187235,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Delta,Kdm5a,-0.329654,-0.3296536796536797,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Delta,Esrrg,0.063492,0.06349206349206349,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Delta,Bhlha15,-0.13456,-0.1345598845598846,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Delta,Etv4,-0.073882,-0.0738816738816739,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Beta,Zfp236,0.449932,0.44993249633051324,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Beta,Klf11,0.224078,0.22407800616733167,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Beta,Hcfc1,-0.101424,-0.10142432327696714,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Beta,Mnx1,0.524217,0.5242173220166559,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Beta,Snai1,0.473232,0.47323223177071283,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Alpha,Tcf7l2,-0.247261,-0.24726077961279605,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Alpha,Smarca5,-0.12078,-0.12077982282058161,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Alpha,Runx2,-0.171328,-0.1713278370433474,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Alpha,Pitx2,0.162417,0.16241694068956586,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Alpha,Arx,0.151144,0.15114444207817357,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Epsilon,Irf5,-0.251483,-0.25148256130790214,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Epsilon,Etv4,-1.786422,-1.786422070844687,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Epsilon,Esrrg,-0.722053,-0.7220528701180744,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Epsilon,Rest,-2.308451,-2.3084507729336967,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Epsilon,Jund,-0.974293,-0.9742931625885559,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Delta,Irf5,-2.103429,-2.1034292279745683,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Delta,Kdm5a,0.393723,0.3937231889191646,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Delta,Esrrg,-1.716028,-1.7160276367847414,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Delta,Bhlha15,-0.085213,-0.08521334514078116,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Delta,Etv4,-2.329298,-2.3292984041780205,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Beta,Zfp236,6.997911,6.997911173660309,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Beta,Klf11,5.110726,5.110725685722071,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Beta,Hcfc1,0.113267,0.11326747574931906,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Beta,Mnx1,10.300117,10.300117187102634,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Beta,Snai1,3.541812,3.5418124713896457,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Alpha,Tcf7l2,-0.146467,-0.14646722615803798,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Alpha,Smarca5,0.175987,0.175987189373297,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Alpha,Runx2,-1.38678,-1.3867802144050865,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Alpha,Pitx2,0.079587,0.07958688283378756,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_specificity,Alpha,Arx,3.277813,3.2778128528610364,True,20261118-020819_pancreas_code_eval_v2_r3
+driver_dynamics,Neutrophil,Cebpe,0.666988,0.6669883950334256,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Neutrophil,Spi1,0.441333,0.44133345885895314,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Monocyte,Spi1,0.471031,0.47103106131769246,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Neutrophil,Cebpg,0.375596,0.3755956899112745,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Monocyte,Cebpe,0.493916,0.49391641577062934,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Monocyte,Cebpg,0.336535,0.3365348502089079,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Neutrophil,Cebpd,0.458529,0.458528876848052,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Dendritic cell,Hoxa7,0.496145,0.49614470892130275,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Neutrophil,Atf6,0.395692,0.39569203794904984,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Erythroid,Hoxb7,0.433114,0.4331141941618587,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Erythroid,Gata1,0.569563,0.5695627930049684,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Monocyte,Elf3,0.328808,0.32880847357860926,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Monocyte,Cebpa,0.359557,0.359556831149116,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Erythroid,Zfp148,0.49037,0.4903700784694623,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Erythroid,Klf1,0.401099,0.4010986310556538,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Dendritic cell,Irf5,-0.095193,-0.09519310919699918,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Basophil,Spi1,0.312385,0.3123847167325428,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Erythroid,Otx2,0.433595,0.4335948113191274,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Basophil,Hoxa7,0.416996,0.41699604743083,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Megakaryocyte,Rarg,0.187089,0.18708851172797736,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Megakaryocyte,Ets1,0.397835,0.3978354978354979,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Basophil,Cebpg,-0.05415,-0.0541501976284585,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Dendritic cell,Ets1,-0.379883,-0.3798833009169214,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Megakaryocyte,Hoxa7,0.024747,0.02474747474747475,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Dendritic cell,Stat6,-0.2,-0.20000000000000004,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Dendritic cell,Rarg,-0.332815,-0.3328146707418728,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Basophil,Cebpe,0.065349,0.06534914361001318,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Basophil,Ets1,0.15415,0.15415019762845847,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Megakaryocyte,Ctnnb1,-0.087229,-0.08722943722943725,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Megakaryocyte,Stat6,0.00184,0.0018398600266345635,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Neutrophil,Cebpe,2.940059,2.9400593082536526,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Neutrophil,Spi1,1.332468,1.3324676122177954,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Monocyte,Spi1,2.179471,2.179470612217795,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Neutrophil,Cebpg,1.079287,1.0792874900398406,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Monocyte,Cebpe,2.119826,2.1198259749203188,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Monocyte,Cebpg,0.891216,0.8912158233731737,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Neutrophil,Cebpd,1.499167,1.499166814741036,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Dendritic cell,Hoxa7,1.285514,1.285514123505976,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Neutrophil,Atf6,3.160626,3.1606262219123513,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Erythroid,Hoxb7,0.736496,0.7364955836653387,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Erythroid,Gata1,1.913814,1.9138135451527225,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Monocyte,Elf3,1.217827,1.2178268041168658,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Monocyte,Cebpa,1.403266,1.403265535059761,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Erythroid,Zfp148,0.979184,0.9791838612217796,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Erythroid,Klf1,1.598765,1.5987649256308099,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Dendritic cell,Irf5,1.42229,1.4222904721115537,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Basophil,Spi1,0.94312,0.9431196122177956,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Erythroid,Otx2,0.905618,0.9056180019256308,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Basophil,Hoxa7,0.493054,0.49305412350597577,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Megakaryocyte,Rarg,0.272972,0.27297214475431614,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Megakaryocyte,Ets1,0.721199,0.7211992875166002,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Basophil,Cebpg,0.500946,0.5009458233731738,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Dendritic cell,Ets1,-0.079061,-0.07906137915006634,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Megakaryocyte,Hoxa7,-0.474966,-0.47496587649402366,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Dendritic cell,Stat6,0.496133,0.4961334102257636,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Dendritic cell,Rarg,0.00283,0.0028304780876492464,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Basophil,Cebpe,1.08016,1.0801603082536522,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Basophil,Ets1,0.245085,0.2450846208499336,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Megakaryocyte,Ctnnb1,0.070174,0.07017441235059761,True,20261118-021110_paul15_code_eval_v2_r1
+driver_specificity,Megakaryocyte,Stat6,0.131667,0.1316674768924303,True,20261118-021110_paul15_code_eval_v2_r1
+driver_dynamics,Neutrophil,Cebpe,0.637842,0.6378424383822733,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Monocyte,Spi1,0.512738,0.5127381223713602,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Neutrophil,Spi1,0.441861,0.4418612983024532,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Neutrophil,Cebpg,0.363153,0.36315305751002946,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Monocyte,Cebpe,0.506458,0.5064583240344082,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Monocyte,Cebpg,0.358176,0.35817573813395226,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Neutrophil,Cebpd,0.447293,0.4472930788047082,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Neutrophil,Atf6,0.338105,0.3381049225835342,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Dendritic cell,Hoxa7,0.49495,0.49494991599547306,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Erythroid,Hoxb7,0.434067,0.43406652381884003,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Erythroid,Gata1,0.570876,0.5708760998532012,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Monocyte,Cebpa,0.405479,0.4054786714667191,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Monocyte,Elf3,0.352944,0.35294443037179335,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Dendritic cell,Irf5,-0.094471,-0.09447068630175051,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Erythroid,Zfp148,0.496097,0.4960966737259368,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Erythroid,Klf1,0.399875,0.39987545379561035,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Basophil,Spi1,0.268257,0.26825653033426894,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Erythroid,Otx2,0.43445,0.4344501094093952,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Basophil,Hoxa7,0.432806,0.4328063241106719,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Megakaryocyte,Rarg,0.273035,0.2730354481428446,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Megakaryocyte,Ets1,0.387411,0.3874106869304101,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Dendritic cell,Spi1,0.414504,0.4145040288969159,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Megakaryocyte,Hoxa7,-0.047488,-0.047487543657080515,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Basophil,Cebpg,-0.061924,-0.06192358366271409,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Dendritic cell,Ets1,-0.377716,-0.3777160322311754,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Basophil,Cebpe,0.180369,0.18036890645586295,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Dendritic cell,Stat6,-0.200556,-0.20055570991942212,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Basophil,Ets1,0.104084,0.10408432147562581,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Megakaryocyte,Ctnnb1,-0.026505,-0.02650535513659817,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Megakaryocyte,Tead1,0.145443,0.14544338755771674,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Neutrophil,Cebpe,2.940059,2.9400593082536526,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Monocyte,Spi1,2.243571,2.243570612217796,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Neutrophil,Spi1,1.332468,1.3324676122177954,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Neutrophil,Cebpg,1.079287,1.0792874900398406,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Monocyte,Cebpe,2.165226,2.165225974920319,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Monocyte,Cebpg,0.917289,0.9172891567065069,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Neutrophil,Cebpd,1.499167,1.499166814741036,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Neutrophil,Atf6,3.160626,3.1606262219123513,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Dendritic cell,Hoxa7,1.322281,1.3222807901726423,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Erythroid,Hoxb7,0.715062,0.7150622503320053,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Erythroid,Gata1,1.8285,1.8285002118193892,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Monocyte,Cebpa,1.505742,1.5057422017264277,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Monocyte,Elf3,1.151237,1.151236804116866,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Dendritic cell,Irf5,1.397844,1.3978438054448872,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Erythroid,Zfp148,0.939017,0.9390171945551129,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Erythroid,Klf1,1.541385,1.54138492563081,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Basophil,Spi1,0.856106,0.8561062788844622,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Erythroid,Otx2,0.843138,0.8431380019256308,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Basophil,Hoxa7,0.455254,0.4552541235059764,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Megakaryocyte,Rarg,0.208252,0.20825214475431614,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Megakaryocyte,Ets1,0.670779,0.6707792875166003,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Dendritic cell,Spi1,1.689741,1.6897406122177956,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Megakaryocyte,Hoxa7,-0.468103,-0.46810254316069044,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Basophil,Cebpg,0.502662,0.5026624900398404,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Dendritic cell,Ets1,-0.148441,-0.14844137915006628,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Basophil,Cebpe,1.08441,1.0844103082536518,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Dendritic cell,Stat6,0.577333,0.5773334102257637,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Basophil,Ets1,0.260595,0.2605946208499336,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Megakaryocyte,Ctnnb1,0.079328,0.07932774568393096,True,20261118-021352_paul15_code_eval_v2_r2
+driver_specificity,Megakaryocyte,Tead1,0.172591,0.1725909456175299,True,20261118-021352_paul15_code_eval_v2_r2
+driver_dynamics,Neutrophil,Cebpe,0.74534,0.7453396191824163,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Neutrophil,Cebpg,0.50716,0.5071597002629109,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Neutrophil,Spi1,0.52278,0.5227803075298058,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Monocyte,Spi1,0.527584,0.5275843218190995,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Dendritic cell,Hoxa7,0.467998,0.46799761045931354,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Neutrophil,Cebpd,0.562609,0.562609300317461,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Neutrophil,Atf6,0.584884,0.5848835385245388,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Erythroid,Hoxb7,0.274213,0.2742133335802531,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Basophil,Rarg,-0.617472,-0.617472250342738,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Erythroid,Gata1,0.492565,0.49256501621037496,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Monocyte,Cebpe,0.592621,0.5926211003985558,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Monocyte,Cebpg,0.414253,0.41425266144441786,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Megakaryocyte,Rarg,-0.203116,-0.2031164176501394,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Erythroid,Zfp148,0.384147,0.3841468105184087,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Erythroid,Klf1,0.318174,0.3181735418821284,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Dendritic cell,Irf5,-0.147763,-0.14776326757432626,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Basophil,Hoxa7,-0.36865,-0.3686495874945723,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Basophil,Rorc,-0.769974,-0.7699739470256188,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Monocyte,Hmga2,0.117193,0.1171928604137986,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Basophil,Ets1,0.142857,0.14285714285714285,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Monocyte,Elf3,0.387803,0.3878027616085991,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Erythroid,Otx2,0.337388,0.33738767335693803,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Dendritic cell,Rarg,-0.335538,-0.33553764934704094,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Dendritic cell,Rfxank,0.727813,0.7278132814670744,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Dendritic cell,Rfx5,0.727813,0.7278132814670744,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Megakaryocyte,Rorc,-0.219942,-0.2199416033991262,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Basophil,Nfkb1,-0.247395,-0.24739470256187582,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Megakaryocyte,Ets1,-0.124191,-0.12419056429232192,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Megakaryocyte,Ctnnb1,0.005897,0.0058973172987974104,True,20261118-021645_paul15_code_eval_v2_r3
+driver_dynamics,Megakaryocyte,Rela,-0.097364,-0.09736355226641999,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Neutrophil,Cebpe,2.919926,2.919925974920319,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Neutrophil,Cebpg,1.133117,1.1331174900398409,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Neutrophil,Spi1,1.296401,1.296400945551129,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Monocyte,Spi1,1.817437,1.8174372788844622,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Dendritic cell,Hoxa7,1.285981,1.285980790172642,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Neutrophil,Cebpd,1.4969,1.4969001480743696,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Neutrophil,Atf6,3.171593,3.1715928885790183,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Erythroid,Hoxb7,0.765362,0.7653622503320056,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Basophil,Rarg,0.08662,0.08662047808764928,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Erythroid,Gata1,1.654044,1.6540435451527224,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Monocyte,Cebpe,1.720533,1.7205326415869853,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Monocyte,Cebpg,0.651174,0.6511741567065075,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Megakaryocyte,Rarg,0.235649,0.2356488114209827,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Erythroid,Zfp148,0.928911,0.9289105278884462,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Erythroid,Klf1,1.236692,1.2366917589641435,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Dendritic cell,Irf5,1.418524,1.4185238054448872,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Basophil,Hoxa7,0.745217,0.7452174568393091,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Basophil,Rorc,0.001034,0.001034189907038574,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Monocyte,Hmga2,0.866848,0.8668480345285525,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Basophil,Ets1,0.27688,0.27687995418326694,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Monocyte,Elf3,0.840313,0.8403134707835326,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Erythroid,Otx2,0.692736,0.6927356685922974,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Dendritic cell,Rarg,0.042864,0.04286381142098272,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Dendritic cell,Rfxank,5.247226,5.247226401062417,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Dendritic cell,Rfx5,5.247226,5.247226401062417,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Megakaryocyte,Rorc,-0.057928,-0.057928143426294765,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Basophil,Nfkb1,0.142319,0.14231932337317388,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Megakaryocyte,Ets1,0.557656,0.557655954183267,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Megakaryocyte,Ctnnb1,0.190711,0.1907110790172643,True,20261118-021645_paul15_code_eval_v2_r3
+driver_specificity,Megakaryocyte,Rela,-0.12153,-0.12152976228419651,True,20261118-021645_paul15_code_eval_v2_r3

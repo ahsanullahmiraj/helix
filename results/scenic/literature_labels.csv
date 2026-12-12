@@ -1,0 +1,69 @@
+dataset,fate,tf,label
+pancreas,Delta,Atoh8,no_evidence
+pancreas,Delta,Tead2,no_evidence
+pancreas,Delta,Tgif2,no_evidence
+pancreas,Delta,Tgif1,no_evidence
+pancreas,Epsilon,Tead2,no_evidence
+pancreas,Epsilon,Atoh8,no_evidence
+pancreas,Epsilon,Tcf3,no_evidence
+pancreas,Epsilon,Tgif2,no_evidence
+pancreas,Epsilon,Nfix,no_evidence
+pancreas,Alpha,Mbnl2,no_evidence
+pancreas,Alpha,Pou6f2,no_evidence
+pancreas,Alpha,Onecut1,mentioned
+pancreas,Alpha,Ehf,no_evidence
+pancreas,Alpha,Bcl11a,mentioned
+pancreas,Beta,Nkx6-1,supports
+pancreas,Beta,Satb1,no_evidence
+pancreas,Beta,Mlxipl,contradicts
+paul15,Dendritic cell,Etv6,supports
+paul15,Dendritic cell,Irf8,supports
+paul15,Dendritic cell,Pou2f2,contradicts
+paul15,Dendritic cell,Arid5a,no_evidence
+paul15,Dendritic cell,Foxp1,supports
+paul15,Megakaryocyte,Gata2,mentioned
+paul15,Megakaryocyte,Nfe2,supports
+paul15,Megakaryocyte,Runx1,supports
+paul15,Megakaryocyte,Myb,supports
+paul15,Megakaryocyte,Cux1,supports
+paul15,Basophil,Gata2,supports
+paul15,Basophil,Runx1,mentioned
+paul15,Basophil,Cux1,no_evidence
+paul15,Basophil,Nfe2,mentioned
+paul15,Basophil,Etv6,mentioned
+paul15,Neutrophil,Xbp1,contradicts
+paul15,Neutrophil,Nfic,mentioned
+paul15,Erythroid,Zfpm1,supports
+paul15,Erythroid,Gfi1b,supports
+paul15,Erythroid,Nfia,unverified
+paul15,Monocyte,Pou2f2,mentioned
+paul15,Monocyte,Xbp1,no_evidence
+pancreas,Delta,Nfya,no_evidence
+pancreas,Delta,Sox9,mentioned
+pancreas,Delta,Rest,no_evidence
+pancreas,Delta,Nfatc4,no_evidence
+pancreas,Delta,Hmga2,no_evidence
+pancreas,Epsilon,Nfatc4,no_evidence
+pancreas,Epsilon,Klf13,no_evidence
+pancreas,Epsilon,Sox10,no_evidence
+pancreas,Epsilon,Tcf7l1,no_evidence
+pancreas,Alpha,Stat1,mentioned
+pancreas,Alpha,Hes1,mentioned
+pancreas,Alpha,Rest,contradicts
+pancreas,Beta,Lhx1,mentioned
+pancreas,Beta,Klf9,mentioned
+paul15,Dendritic cell,Sox4,mentioned
+paul15,Dendritic cell,Irf1,supports
+paul15,Dendritic cell,Rara,supports
+paul15,Megakaryocyte,Pbx1,supports
+paul15,Megakaryocyte,Klf3,no_evidence
+paul15,Megakaryocyte,Foxn3,no_evidence
+paul15,Basophil,Sox4,mentioned
+paul15,Basophil,Irf1,no_evidence
+paul15,Neutrophil,Arid3a,no_evidence
+paul15,Neutrophil,Irf8,supports
+paul15,Erythroid,E2f4,supports
+paul15,Erythroid,Tcf3,mentioned
+paul15,Monocyte,Klf4,mentioned
+paul15,Monocyte,Etv6,supports
+paul15,Monocyte,Arid3a,no_evidence

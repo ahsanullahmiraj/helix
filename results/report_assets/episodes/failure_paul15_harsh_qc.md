@@ -1,0 +1,44 @@
+# Episode: failure_paul15_harsh_qc
+
+Run `20261112-200759_paul15_exp_C3_harsh_qc_r1` - dataset **paul15**, condition C3_agent, fault `harsh_qc`. Final status **retries_exhausted**, retries 8, weak steps ['cluster_leiden', 'annotate_markers'], 29 LLM calls, cost <= $0.0191, 53.7 s.
+
+Excerpt of `trace.jsonl` (only fault, failed checks, decisions, limits and the checks that passed after a correction). Times are seconds from the start of the run.
+
+- **    4 s planner**: root `Progenitor`, expected terminal states ['Erythroid', 'Megakaryocyte', 'Basophil', 'Monocyte', 'Neutrophil', 'Dendritic cell']
+- **    5 s fault injected** into `qc_filter`: `{"min_genes": 900}`
+- **    5 s check `qc_filter` attempt 1: FAIL**: fraction of cells kept 0.47 outside [0.6, 1.0]: QC is too strict (evidence: met:qc_filter, tab:qc_population_loss)
+- **    6 s evaluator decision**: `retry` -> `qc_filter` `{"min_genes": 500}`  
+  _Diagnosis (LLM):_ QC is too strict: min_genes=900 removes over half the cells (47% kept, below the 0.6 threshold), disproportionately losing rare populations like Megakaryocyte, Basophil, and Dendritic cell. Lowering min_genes should retain more cells while preserving these populations.
+- **    7 s check `qc_filter` attempt 2: PASS after correction** (evidence: met:qc_filter-2, tab:qc_population_loss-2)
+- **   19 s check `annotate_markers` attempt 1: FAIL**: expected cell types not assigned to any cluster: ['Basophil', 'Neutrophil'] (often clusters too coarse; a higher Leiden resolution can separate them) (evidence: met:annotate_markers, tab:cluster_marker_scores)
+- **   20 s evaluator decision**: `revisit` -> `cluster_leiden` `{"resolution": 1.8}`  
+  _Diagnosis (LLM):_ Basophil and Neutrophil populations are missing because Leiden resolution 1.0 produced too few/too coarse clusters, merging these populations into other clusters. annotate_markers has no tunable parameters, so the fix is upstream at clustering.
+- **   21 s check `cluster_leiden` attempt 2: PASS after correction** (evidence: met:cluster_leiden-2, fig:umap_leiden-2)
+- **   22 s check `annotate_markers` attempt 2: FAIL**: expected cell types not assigned to any cluster: ['Basophil', 'Neutrophil'] (often clusters too coarse; a higher Leiden resolution can separate them) (evidence: met:annotate_markers-2, tab:cluster_marker_scores-2)
+- **   24 s evaluator decision**: `revisit` -> `cluster_leiden` `{"resolution": 2.6}`  
+  _Diagnosis (LLM):_ Basophil and Neutrophil are missing because clusters are too coarse at resolution 1.8; annotate_markers has no tunable parameters, so the fix is upstream in clustering. Raising Leiden resolution should split granulocyte/basophil populations into their own clusters.
+- **   25 s check `cluster_leiden` attempt 3: FAIL**: silhouette 0.049 < 0.05: clusters poorly separated (evidence: met:cluster_leiden-3, fig:umap_leiden-3)
+- **   26 s evaluator decision**: `retry` -> `cluster_leiden` `{"resolution": 2.0}`  
+  _Diagnosis (LLM):_ Silhouette is marginally below threshold (0.049 vs 0.05) at resolution 2.6, which over-clusters (22 clusters) and fragments populations, hurting separation. Lower resolution should merge fragments and improve silhouette while still resolving the expected terminal types.
+- **   27 s check `cluster_leiden` attempt 4: PASS after correction** (evidence: met:cluster_leiden-4, fig:umap_leiden-4)
+- **   28 s check `annotate_markers` attempt 3: FAIL**: expected cell types not assigned to any cluster: ['Basophil', 'Neutrophil'] (often clusters too coarse; a higher Leiden resolution can separate them) (evidence: met:annotate_markers-3, tab:cluster_marker_scores-3)
+- **   30 s evaluator decision**: `revisit` -> `embed` `{"n_pcs": 40, "n_neighbors": 15}`  
+  _Diagnosis (LLM):_ Basophil and Neutrophil are missing because the clustering is too coarse to give these populations their own clusters; annotate_markers has no tunable parameters, so the fix must come from clustering. However cluster_leiden has already used all 3 retries (resolutions 1.0, 1.8, 2.6, 2.0), so it cannot be targeted again. The remaining lever upstream is the embedding, which shapes the kNN graph and thus the clusters; increasing n_neighbors/n_pcs can improve separation of rare granulocyte populations.
+- **   34 s check `embed` attempt 2: PASS after correction** (evidence: met:embed-2)
+- **   35 s check `cluster_leiden` attempt 5: FAIL**: silhouette 0.041 < 0.05: clusters poorly separated (evidence: met:cluster_leiden-5, fig:umap_leiden-5)
+- **   35 s limit** at `cluster_leiden`: step retry limit reached
+- **   36 s check `annotate_markers` attempt 4: FAIL**: expected cell types not assigned to any cluster: ['Basophil', 'Neutrophil'] (often clusters too coarse; a higher Leiden resolution can separate them) (evidence: met:annotate_markers-4, tab:cluster_marker_scores-4)
+- **   38 s evaluator decision**: `accept_weak` -> `annotate_markers` `{}`  
+  _Diagnosis (LLM):_ Basophil and Neutrophil are missing because clusters are too coarse to separate these populations. annotate_markers has no tunable parameters, so the fix must come from clustering. However, cluster_leiden has exhausted its 3 retries and cannot be targeted. The next upstream step with remaining retries is embed, which controls the kNN graph structure; adjusting n_neighbors/n_pcs can change cluster granularity. But since the check explicitly points to Leiden resolution and that step is at its retry limit, no parameter change is available at the failing step or its direct upstream clustering step.
+- **   39 s check `compute_pseudotime` attempt 1: FAIL**: pseudotime does not increase with terminal-marker score (rho=-0.05, must be > 0.0) (evidence: met:compute_pseudotime, fig:umap_pseudotime)
+- **   41 s evaluator decision**: `retry` -> `compute_pseudotime` `{"n_dcs": 5}`  
+  _Diagnosis (LLM):_ Pseudotime runs backwards: progenitor score decreases (rho=-0.33) and terminal score does not increase (rho=-0.05). The root 'Progenitor' is a valid starting population, but the diffusion component chosen is anti-correlated with differentiation, likely because n_dcs=10 captures a component dominated by a different axis. Adjusting n_dcs to a smaller value should select a diffusion component that better tracks the progenitor-to-terminal axis.
+- **   42 s check `compute_pseudotime` attempt 2: FAIL**: pseudotime does not increase with terminal-marker score (rho=-0.01, must be > 0.0) (evidence: met:compute_pseudotime-2, fig:umap_pseudotime-2)
+- **   44 s evaluator decision**: `retry` -> `compute_pseudotime` `{"root": "Granulocyte-monocyte progenitor", "n_dcs": 15}`  
+  _Diagnosis (LLM):_ Pseudotime is anti-correlated with both progenitor and terminal scores (rho_progenitor=-0.37, rho_terminal=-0.01), and median pseudotime is lowest for Progenitor and highest for Erythroid/DC. This indicates the diffusion trajectory is not oriented from the progenitor root toward terminal states — the root cell chosen is not a valid starting point of differentiation, likely because the Progenitor population is not well separated in the diffusion space (annotation/clustering issues: Basophil and Neutrophil were never assigned clusters, and clustering has been unstable). The root resolution from cell_type may be picking a cell in a poorly connected region. Since the root is the key lever and the trajectory runs backwards, retry compute_pseudotime with a different root specification (e.g., a specific cluster id or a different progenitor label) and more diffusion components to better capture the branching structure.
+- **   45 s check `compute_pseudotime` attempt 3: FAIL**: pseudotime does not increase with terminal-marker score (rho=-0.08, must be > 0.0) (evidence: met:compute_pseudotime-3, fig:umap_pseudotime-3)
+- **   47 s evaluator decision**: `retry` -> `compute_pseudotime` `{"root": "Progenitor", "n_dcs": 20}`  
+  _Diagnosis (LLM):_ The root 'Granulocyte-monocyte progenitor' is an intermediate, not the earliest progenitor; the true starting point is the 'Progenitor' population (Cd34/Kit/Gata2). Using an intermediate as root makes the trajectory run backwards, so terminal-marker score does not increase with pseudotime (rho negative). Earlier attempts with root 'Progenitor' also failed, but those used small n_dcs (5, 10); the diffusion structure may need more components. However, the more fundamental issue is that the root should be the earliest progenitor and the diffusion components should capture the full trajectory. Retry with root 'Progenitor' and a larger n_dcs to better resolve the branching trajectory.
+- **   48 s check `compute_pseudotime` attempt 4: FAIL**: pseudotime does not increase with terminal-marker score (rho=-0.05, must be > 0.0) (evidence: met:compute_pseudotime-4, fig:umap_pseudotime-4)
+- **   48 s limit** at `compute_pseudotime`: run retry limit reached
+- **   54 s run end**: status `retries_exhausted`

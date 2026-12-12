@@ -1,0 +1,351 @@
+dataset,method,seed,fate,rank,tf
+pancreas,CollecTRI,,Delta,1,Irf5
+pancreas,CollecTRI,,Delta,2,Kdm5a
+pancreas,CollecTRI,,Delta,3,Esrrg
+pancreas,CollecTRI,,Delta,4,Bhlha15
+pancreas,CollecTRI,,Delta,5,Etv4
+pancreas,CollecTRI,,Epsilon,1,Irf5
+pancreas,CollecTRI,,Epsilon,2,Etv4
+pancreas,CollecTRI,,Epsilon,3,Esrrg
+pancreas,CollecTRI,,Epsilon,4,Rest
+pancreas,CollecTRI,,Epsilon,5,Jund
+pancreas,CollecTRI,,Alpha,1,Tcf7l2
+pancreas,CollecTRI,,Alpha,2,Smarca5
+pancreas,CollecTRI,,Alpha,3,Runx2
+pancreas,CollecTRI,,Alpha,4,Pitx2
+pancreas,CollecTRI,,Alpha,5,Arx
+pancreas,CollecTRI,,Beta,1,Zfp236
+pancreas,CollecTRI,,Beta,2,Klf11
+pancreas,CollecTRI,,Beta,3,Hcfc1
+pancreas,CollecTRI,,Beta,4,Mnx1
+pancreas,CollecTRI,,Beta,5,Snai1
+pancreas,SCENIC,seed0,Delta,1,Nfya
+pancreas,SCENIC,seed0,Delta,2,Sox9
+pancreas,SCENIC,seed0,Delta,3,Rest
+pancreas,SCENIC,seed0,Delta,4,Nfatc4
+pancreas,SCENIC,seed0,Delta,5,Hmga2
+pancreas,SCENIC,seed0,Epsilon,1,Tcf3
+pancreas,SCENIC,seed0,Epsilon,2,Nfatc4
+pancreas,SCENIC,seed0,Epsilon,3,Klf13
+pancreas,SCENIC,seed0,Epsilon,4,Sox10
+pancreas,SCENIC,seed0,Epsilon,5,Tcf7l1
+pancreas,SCENIC,seed0,Alpha,1,Stat1
+pancreas,SCENIC,seed0,Alpha,2,Hes1
+pancreas,SCENIC,seed0,Alpha,3,Rest
+pancreas,SCENIC,seed0,Alpha,4,Ehf
+pancreas,SCENIC,seed0,Alpha,5,Onecut1
+pancreas,SCENIC,seed0,Beta,1,Nkx6-1
+pancreas,SCENIC,seed0,Beta,2,Mnx1
+pancreas,SCENIC,seed0,Beta,3,Pdx1
+pancreas,SCENIC,seed0,Beta,4,Lhx1
+pancreas,SCENIC,seed0,Beta,5,Klf9
+pancreas,SCENIC,seed1,Delta,1,Nfe2l2
+pancreas,SCENIC,seed1,Delta,2,Sox9
+pancreas,SCENIC,seed1,Delta,3,Tcf3
+pancreas,SCENIC,seed1,Delta,4,Hnf1b
+pancreas,SCENIC,seed1,Delta,5,Hmga2
+pancreas,SCENIC,seed1,Epsilon,1,Tcf3
+pancreas,SCENIC,seed1,Epsilon,2,Grhl2
+pancreas,SCENIC,seed1,Epsilon,3,Sox9
+pancreas,SCENIC,seed1,Epsilon,4,Elf5
+pancreas,SCENIC,seed1,Epsilon,5,Nfe2l2
+pancreas,SCENIC,seed1,Alpha,1,Klf8
+pancreas,SCENIC,seed1,Alpha,2,E2f2
+pancreas,SCENIC,seed1,Alpha,3,Tfdp2
+pancreas,SCENIC,seed1,Alpha,4,Rara
+pancreas,SCENIC,seed1,Alpha,5,Sox9
+pancreas,SCENIC,seed1,Beta,1,Nkx6-1
+pancreas,SCENIC,seed1,Beta,2,Mnx1
+pancreas,SCENIC,seed1,Beta,3,Pdx1
+pancreas,SCENIC,seed1,Beta,4,Vdr
+pancreas,SCENIC,seed1,Beta,5,Lhx1
+pancreas,SCENIC,seed2,Delta,1,Sox9
+pancreas,SCENIC,seed2,Delta,2,Tcf3
+pancreas,SCENIC,seed2,Delta,3,Rest
+pancreas,SCENIC,seed2,Delta,4,Hes1
+pancreas,SCENIC,seed2,Delta,5,Tcf7l2
+pancreas,SCENIC,seed2,Epsilon,1,Tcf3
+pancreas,SCENIC,seed2,Epsilon,2,Patz1
+pancreas,SCENIC,seed2,Epsilon,3,Rara
+pancreas,SCENIC,seed2,Epsilon,4,Nfix
+pancreas,SCENIC,seed2,Epsilon,5,Sox9
+pancreas,SCENIC,seed2,Alpha,1,Elk3
+pancreas,SCENIC,seed2,Alpha,2,Mbnl2
+pancreas,SCENIC,seed2,Alpha,3,Rest
+pancreas,SCENIC,seed2,Alpha,4,Elk4
+pancreas,SCENIC,seed2,Alpha,5,Ehf
+pancreas,SCENIC,seed2,Beta,1,Nkx6-1
+pancreas,SCENIC,seed2,Beta,2,Mnx1
+pancreas,SCENIC,seed2,Beta,3,Pdx1
+pancreas,SCENIC,seed2,Beta,4,Vdr
+pancreas,SCENIC,seed2,Beta,5,Klf10
+pancreas,SCENIC (no motifs),seed0,Delta,1,Atoh8
+pancreas,SCENIC (no motifs),seed0,Delta,2,Tead2
+pancreas,SCENIC (no motifs),seed0,Delta,3,Hhex
+pancreas,SCENIC (no motifs),seed0,Delta,4,Tgif2
+pancreas,SCENIC (no motifs),seed0,Delta,5,Tgif1
+pancreas,SCENIC (no motifs),seed0,Epsilon,1,Tead2
+pancreas,SCENIC (no motifs),seed0,Epsilon,2,Atoh8
+pancreas,SCENIC (no motifs),seed0,Epsilon,3,Tcf3
+pancreas,SCENIC (no motifs),seed0,Epsilon,4,Tgif2
+pancreas,SCENIC (no motifs),seed0,Epsilon,5,Nfix
+pancreas,SCENIC (no motifs),seed0,Alpha,1,Mbnl2
+pancreas,SCENIC (no motifs),seed0,Alpha,2,Pou6f2
+pancreas,SCENIC (no motifs),seed0,Alpha,3,Onecut1
+pancreas,SCENIC (no motifs),seed0,Alpha,4,Ehf
+pancreas,SCENIC (no motifs),seed0,Alpha,5,Bcl11a
+pancreas,SCENIC (no motifs),seed0,Beta,1,Nkx6-1
+pancreas,SCENIC (no motifs),seed0,Beta,2,Satb1
+pancreas,SCENIC (no motifs),seed0,Beta,3,Mnx1
+pancreas,SCENIC (no motifs),seed0,Beta,4,Pdx1
+pancreas,SCENIC (no motifs),seed0,Beta,5,Mlxipl
+pancreas,SCENIC (no motifs),seed1,Delta,1,Atoh8
+pancreas,SCENIC (no motifs),seed1,Delta,2,Tead2
+pancreas,SCENIC (no motifs),seed1,Delta,3,Zscan12
+pancreas,SCENIC (no motifs),seed1,Delta,4,Hhex
+pancreas,SCENIC (no motifs),seed1,Delta,5,Tgif2
+pancreas,SCENIC (no motifs),seed1,Epsilon,1,Tead2
+pancreas,SCENIC (no motifs),seed1,Epsilon,2,Atoh8
+pancreas,SCENIC (no motifs),seed1,Epsilon,3,Tcf3
+pancreas,SCENIC (no motifs),seed1,Epsilon,4,Tgif2
+pancreas,SCENIC (no motifs),seed1,Epsilon,5,Scx
+pancreas,SCENIC (no motifs),seed1,Alpha,1,Rfx7
+pancreas,SCENIC (no motifs),seed1,Alpha,2,Mbnl2
+pancreas,SCENIC (no motifs),seed1,Alpha,3,Pou6f2
+pancreas,SCENIC (no motifs),seed1,Alpha,4,Onecut1
+pancreas,SCENIC (no motifs),seed1,Alpha,5,Gabpa
+pancreas,SCENIC (no motifs),seed1,Beta,1,Nkx6-1
+pancreas,SCENIC (no motifs),seed1,Beta,2,Mnx1
+pancreas,SCENIC (no motifs),seed1,Beta,3,Pdx1
+pancreas,SCENIC (no motifs),seed1,Beta,4,Mlxipl
+pancreas,SCENIC (no motifs),seed1,Beta,5,Insm1
+pancreas,SCENIC (no motifs),seed2,Delta,1,Tead2
+pancreas,SCENIC (no motifs),seed2,Delta,2,Sox9
+pancreas,SCENIC (no motifs),seed2,Delta,3,Tgif2
+pancreas,SCENIC (no motifs),seed2,Delta,4,Nfib
+pancreas,SCENIC (no motifs),seed2,Delta,5,Tcf3
+pancreas,SCENIC (no motifs),seed2,Epsilon,1,Tead2
+pancreas,SCENIC (no motifs),seed2,Epsilon,2,Tcf3
+pancreas,SCENIC (no motifs),seed2,Epsilon,3,Tgif2
+pancreas,SCENIC (no motifs),seed2,Epsilon,4,Atoh8
+pancreas,SCENIC (no motifs),seed2,Epsilon,5,Ppard
+pancreas,SCENIC (no motifs),seed2,Alpha,1,Rfx7
+pancreas,SCENIC (no motifs),seed2,Alpha,2,Mbnl2
+pancreas,SCENIC (no motifs),seed2,Alpha,3,Pou6f2
+pancreas,SCENIC (no motifs),seed2,Alpha,4,Arid5b
+pancreas,SCENIC (no motifs),seed2,Alpha,5,E2f6
+pancreas,SCENIC (no motifs),seed2,Beta,1,Nkx6-1
+pancreas,SCENIC (no motifs),seed2,Beta,2,Mnx1
+pancreas,SCENIC (no motifs),seed2,Beta,3,Pdx1
+pancreas,SCENIC (no motifs),seed2,Beta,4,Mlxipl
+pancreas,SCENIC (no motifs),seed2,Beta,5,Zxdb
+paul15,CollecTRI,,Dendritic cell,1,Hoxa7
+paul15,CollecTRI,,Dendritic cell,2,Rarg
+paul15,CollecTRI,,Dendritic cell,3,Irf5
+paul15,CollecTRI,,Dendritic cell,4,Ets1
+paul15,CollecTRI,,Dendritic cell,5,Rfxank
+paul15,CollecTRI,,Megakaryocyte,1,Zic1
+paul15,CollecTRI,,Megakaryocyte,2,Fli1
+paul15,CollecTRI,,Megakaryocyte,3,Rarg
+paul15,CollecTRI,,Megakaryocyte,4,Rorc
+paul15,CollecTRI,,Megakaryocyte,5,Tcf3
+paul15,CollecTRI,,Basophil,1,Rarg
+paul15,CollecTRI,,Basophil,2,Rorc
+paul15,CollecTRI,,Basophil,3,Ets1
+paul15,CollecTRI,,Basophil,4,Hoxa7
+paul15,CollecTRI,,Basophil,5,Rfxank
+paul15,CollecTRI,,Neutrophil,1,Cebpe
+paul15,CollecTRI,,Neutrophil,2,Spi1
+paul15,CollecTRI,,Neutrophil,3,Cebpg
+paul15,CollecTRI,,Neutrophil,4,Atf6
+paul15,CollecTRI,,Neutrophil,5,Cebpd
+paul15,CollecTRI,,Erythroid,1,Hoxb7
+paul15,CollecTRI,,Erythroid,2,Zfp148
+paul15,CollecTRI,,Erythroid,3,Gata1
+paul15,CollecTRI,,Erythroid,4,Otx2
+paul15,CollecTRI,,Erythroid,5,Klf1
+paul15,CollecTRI,,Monocyte,1,Spi1
+paul15,CollecTRI,,Monocyte,2,Cebpe
+paul15,CollecTRI,,Monocyte,3,Cebpg
+paul15,CollecTRI,,Monocyte,4,Irf5
+paul15,CollecTRI,,Monocyte,5,Hmga2
+paul15,SCENIC,seed0,Dendritic cell,1,Sox4
+paul15,SCENIC,seed0,Dendritic cell,2,Irf1
+paul15,SCENIC,seed0,Dendritic cell,3,Irf5
+paul15,SCENIC,seed0,Dendritic cell,4,Rara
+paul15,SCENIC,seed0,Dendritic cell,5,Etv6
+paul15,SCENIC,seed0,Megakaryocyte,1,Gata2
+paul15,SCENIC,seed0,Megakaryocyte,2,Nfe2
+paul15,SCENIC,seed0,Megakaryocyte,3,Pbx1
+paul15,SCENIC,seed0,Megakaryocyte,4,Klf3
+paul15,SCENIC,seed0,Megakaryocyte,5,Foxn3
+paul15,SCENIC,seed0,Basophil,1,Sox4
+paul15,SCENIC,seed0,Basophil,2,Ets1
+paul15,SCENIC,seed0,Basophil,3,Irf1
+paul15,SCENIC,seed0,Basophil,4,Runx1
+paul15,SCENIC,seed0,Basophil,5,Hoxa7
+paul15,SCENIC,seed0,Neutrophil,1,Cebpe
+paul15,SCENIC,seed0,Neutrophil,2,Cebpa
+paul15,SCENIC,seed0,Neutrophil,3,Gfi1
+paul15,SCENIC,seed0,Neutrophil,4,Arid3a
+paul15,SCENIC,seed0,Neutrophil,5,Irf8
+paul15,SCENIC,seed0,Erythroid,1,Gata1
+paul15,SCENIC,seed0,Erythroid,2,Klf1
+paul15,SCENIC,seed0,Erythroid,3,E2f4
+paul15,SCENIC,seed0,Erythroid,4,Tcf3
+paul15,SCENIC,seed0,Erythroid,5,Nfia
+paul15,SCENIC,seed0,Monocyte,1,Irf8
+paul15,SCENIC,seed0,Monocyte,2,Cebpa
+paul15,SCENIC,seed0,Monocyte,3,Klf4
+paul15,SCENIC,seed0,Monocyte,4,Etv6
+paul15,SCENIC,seed0,Monocyte,5,Arid3a
+paul15,SCENIC,seed1,Dendritic cell,1,Rara
+paul15,SCENIC,seed1,Dendritic cell,2,Elk3
+paul15,SCENIC,seed1,Dendritic cell,3,Nfatc1
+paul15,SCENIC,seed1,Dendritic cell,4,Fli1
+paul15,SCENIC,seed1,Dendritic cell,5,Stat3
+paul15,SCENIC,seed1,Megakaryocyte,1,Gata2
+paul15,SCENIC,seed1,Megakaryocyte,2,Nfe2
+paul15,SCENIC,seed1,Megakaryocyte,3,Tfdp2
+paul15,SCENIC,seed1,Megakaryocyte,4,Stat1
+paul15,SCENIC,seed1,Megakaryocyte,5,Pbx1
+paul15,SCENIC,seed1,Basophil,1,Sox4
+paul15,SCENIC,seed1,Basophil,2,Fli1
+paul15,SCENIC,seed1,Basophil,3,Irf1
+paul15,SCENIC,seed1,Basophil,4,Ikzf2
+paul15,SCENIC,seed1,Basophil,5,Nfatc1
+paul15,SCENIC,seed1,Neutrophil,1,Cebpe
+paul15,SCENIC,seed1,Neutrophil,2,Gfi1
+paul15,SCENIC,seed1,Neutrophil,3,Arid3a
+paul15,SCENIC,seed1,Neutrophil,4,Cebpa
+paul15,SCENIC,seed1,Neutrophil,5,Nfic
+paul15,SCENIC,seed1,Erythroid,1,Gata1
+paul15,SCENIC,seed1,Erythroid,2,Klf1
+paul15,SCENIC,seed1,Erythroid,3,E2f4
+paul15,SCENIC,seed1,Erythroid,4,Gfi1b
+paul15,SCENIC,seed1,Erythroid,5,Nfia
+paul15,SCENIC,seed1,Monocyte,1,Irf8
+paul15,SCENIC,seed1,Monocyte,2,Etv6
+paul15,SCENIC,seed1,Monocyte,3,Cebpe
+paul15,SCENIC,seed1,Monocyte,4,Gfi1
+paul15,SCENIC,seed1,Monocyte,5,Cebpa
+paul15,SCENIC,seed2,Dendritic cell,1,Sox4
+paul15,SCENIC,seed2,Dendritic cell,2,Elk3
+paul15,SCENIC,seed2,Dendritic cell,3,Irf5
+paul15,SCENIC,seed2,Dendritic cell,4,Hoxa7
+paul15,SCENIC,seed2,Dendritic cell,5,Klf4
+paul15,SCENIC,seed2,Megakaryocyte,1,Gata2
+paul15,SCENIC,seed2,Megakaryocyte,2,Nfe2
+paul15,SCENIC,seed2,Megakaryocyte,3,Pbx1
+paul15,SCENIC,seed2,Megakaryocyte,4,Tfdp2
+paul15,SCENIC,seed2,Megakaryocyte,5,Zbtb20
+paul15,SCENIC,seed2,Basophil,1,Sox4
+paul15,SCENIC,seed2,Basophil,2,Fli1
+paul15,SCENIC,seed2,Basophil,3,Smad1
+paul15,SCENIC,seed2,Basophil,4,Hoxa7
+paul15,SCENIC,seed2,Basophil,5,Foxp1
+paul15,SCENIC,seed2,Neutrophil,1,Cebpe
+paul15,SCENIC,seed2,Neutrophil,2,Cebpa
+paul15,SCENIC,seed2,Neutrophil,3,Gfi1
+paul15,SCENIC,seed2,Neutrophil,4,Arid3a
+paul15,SCENIC,seed2,Neutrophil,5,Etv6
+paul15,SCENIC,seed2,Erythroid,1,Klf1
+paul15,SCENIC,seed2,Erythroid,2,Gata1
+paul15,SCENIC,seed2,Erythroid,3,E2f4
+paul15,SCENIC,seed2,Erythroid,4,Gfi1b
+paul15,SCENIC,seed2,Erythroid,5,Nfia
+paul15,SCENIC,seed2,Monocyte,1,Irf8
+paul15,SCENIC,seed2,Monocyte,2,Cebpa
+paul15,SCENIC,seed2,Monocyte,3,Etv6
+paul15,SCENIC,seed2,Monocyte,4,Arid3a
+paul15,SCENIC,seed2,Monocyte,5,Klf4
+paul15,SCENIC (no motifs),seed0,Dendritic cell,1,Etv6
+paul15,SCENIC (no motifs),seed0,Dendritic cell,2,Irf8
+paul15,SCENIC (no motifs),seed0,Dendritic cell,3,Pou2f2
+paul15,SCENIC (no motifs),seed0,Dendritic cell,4,Arid5a
+paul15,SCENIC (no motifs),seed0,Dendritic cell,5,Foxp1
+paul15,SCENIC (no motifs),seed0,Megakaryocyte,1,Gata2
+paul15,SCENIC (no motifs),seed0,Megakaryocyte,2,Nfe2
+paul15,SCENIC (no motifs),seed0,Megakaryocyte,3,Runx1
+paul15,SCENIC (no motifs),seed0,Megakaryocyte,4,Myb
+paul15,SCENIC (no motifs),seed0,Megakaryocyte,5,Cux1
+paul15,SCENIC (no motifs),seed0,Basophil,1,Gata2
+paul15,SCENIC (no motifs),seed0,Basophil,2,Runx1
+paul15,SCENIC (no motifs),seed0,Basophil,3,Cux1
+paul15,SCENIC (no motifs),seed0,Basophil,4,Nfe2
+paul15,SCENIC (no motifs),seed0,Basophil,5,Etv6
+paul15,SCENIC (no motifs),seed0,Neutrophil,1,Cebpe
+paul15,SCENIC (no motifs),seed0,Neutrophil,2,Cebpa
+paul15,SCENIC (no motifs),seed0,Neutrophil,3,Gfi1
+paul15,SCENIC (no motifs),seed0,Neutrophil,4,Xbp1
+paul15,SCENIC (no motifs),seed0,Neutrophil,5,Nfic
+paul15,SCENIC (no motifs),seed0,Erythroid,1,Zfpm1
+paul15,SCENIC (no motifs),seed0,Erythroid,2,Gata1
+paul15,SCENIC (no motifs),seed0,Erythroid,3,Gfi1b
+paul15,SCENIC (no motifs),seed0,Erythroid,4,Nfia
+paul15,SCENIC (no motifs),seed0,Erythroid,5,Klf1
+paul15,SCENIC (no motifs),seed0,Monocyte,1,Irf8
+paul15,SCENIC (no motifs),seed0,Monocyte,2,Pou2f2
+paul15,SCENIC (no motifs),seed0,Monocyte,3,Cebpa
+paul15,SCENIC (no motifs),seed0,Monocyte,4,Xbp1
+paul15,SCENIC (no motifs),seed0,Monocyte,5,Cebpe
+paul15,SCENIC (no motifs),seed1,Dendritic cell,1,Pou2f2
+paul15,SCENIC (no motifs),seed1,Dendritic cell,2,Irf8
+paul15,SCENIC (no motifs),seed1,Dendritic cell,3,Stat3
+paul15,SCENIC (no motifs),seed1,Dendritic cell,4,Etv6
+paul15,SCENIC (no motifs),seed1,Dendritic cell,5,Nfic
+paul15,SCENIC (no motifs),seed1,Megakaryocyte,1,Gata2
+paul15,SCENIC (no motifs),seed1,Megakaryocyte,2,Nfe2
+paul15,SCENIC (no motifs),seed1,Megakaryocyte,3,Myb
+paul15,SCENIC (no motifs),seed1,Megakaryocyte,4,Runx1
+paul15,SCENIC (no motifs),seed1,Megakaryocyte,5,Pbx1
+paul15,SCENIC (no motifs),seed1,Basophil,1,Gata2
+paul15,SCENIC (no motifs),seed1,Basophil,2,Runx1
+paul15,SCENIC (no motifs),seed1,Basophil,3,Nfe2
+paul15,SCENIC (no motifs),seed1,Basophil,4,Etv6
+paul15,SCENIC (no motifs),seed1,Basophil,5,Foxp1
+paul15,SCENIC (no motifs),seed1,Neutrophil,1,Cebpe
+paul15,SCENIC (no motifs),seed1,Neutrophil,2,Xbp1
+paul15,SCENIC (no motifs),seed1,Neutrophil,3,Cebpa
+paul15,SCENIC (no motifs),seed1,Neutrophil,4,Jdp2
+paul15,SCENIC (no motifs),seed1,Neutrophil,5,Arid3a
+paul15,SCENIC (no motifs),seed1,Erythroid,1,Zfpm1
+paul15,SCENIC (no motifs),seed1,Erythroid,2,Gata1
+paul15,SCENIC (no motifs),seed1,Erythroid,3,Klf1
+paul15,SCENIC (no motifs),seed1,Erythroid,4,Gfi1b
+paul15,SCENIC (no motifs),seed1,Erythroid,5,Nfia
+paul15,SCENIC (no motifs),seed1,Monocyte,1,Irf8
+paul15,SCENIC (no motifs),seed1,Monocyte,2,Nfic
+paul15,SCENIC (no motifs),seed1,Monocyte,3,Cebpa
+paul15,SCENIC (no motifs),seed1,Monocyte,4,Arid3a
+paul15,SCENIC (no motifs),seed1,Monocyte,5,Jdp2
+paul15,SCENIC (no motifs),seed2,Dendritic cell,1,Etv6
+paul15,SCENIC (no motifs),seed2,Dendritic cell,2,Pou2f2
+paul15,SCENIC (no motifs),seed2,Dendritic cell,3,Irf8
+paul15,SCENIC (no motifs),seed2,Dendritic cell,4,Lyl1
+paul15,SCENIC (no motifs),seed2,Dendritic cell,5,Foxp1
+paul15,SCENIC (no motifs),seed2,Megakaryocyte,1,Gata2
+paul15,SCENIC (no motifs),seed2,Megakaryocyte,2,Nfe2
+paul15,SCENIC (no motifs),seed2,Megakaryocyte,3,Pbx1
+paul15,SCENIC (no motifs),seed2,Megakaryocyte,4,Myb
+paul15,SCENIC (no motifs),seed2,Megakaryocyte,5,Mycn
+paul15,SCENIC (no motifs),seed2,Basophil,1,Gata2
+paul15,SCENIC (no motifs),seed2,Basophil,2,Nfe2
+paul15,SCENIC (no motifs),seed2,Basophil,3,Runx1
+paul15,SCENIC (no motifs),seed2,Basophil,4,Etv6
+paul15,SCENIC (no motifs),seed2,Basophil,5,Sox4
+paul15,SCENIC (no motifs),seed2,Neutrophil,1,Cebpe
+paul15,SCENIC (no motifs),seed2,Neutrophil,2,Cebpa
+paul15,SCENIC (no motifs),seed2,Neutrophil,3,Xbp1
+paul15,SCENIC (no motifs),seed2,Neutrophil,4,Arid3a
+paul15,SCENIC (no motifs),seed2,Neutrophil,5,Gfi1
+paul15,SCENIC (no motifs),seed2,Erythroid,1,Gata1
+paul15,SCENIC (no motifs),seed2,Erythroid,2,Zfpm1
+paul15,SCENIC (no motifs),seed2,Erythroid,3,Gfi1b
+paul15,SCENIC (no motifs),seed2,Erythroid,4,Klf1
+paul15,SCENIC (no motifs),seed2,Erythroid,5,Nfia
+paul15,SCENIC (no motifs),seed2,Monocyte,1,Irf8
+paul15,SCENIC (no motifs),seed2,Monocyte,2,Arid3a
+paul15,SCENIC (no motifs),seed2,Monocyte,3,Pou2f2
+paul15,SCENIC (no motifs),seed2,Monocyte,4,Cebpa
+paul15,SCENIC (no motifs),seed2,Monocyte,5,Xbp1

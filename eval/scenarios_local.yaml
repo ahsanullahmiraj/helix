@@ -1,0 +1,9 @@
+# Extra E1: the full agent with local models served by Ollama.
+# Run with: python scripts/04_run_experiments.py --config eval/scenarios_local.yaml
+# Results join the main matrix (same index), so 05_make_figures.py shows C1-C5 together.
+datasets: [pancreas, paul15]
+scenarios: [clean, wrong_root, bad_resolution, harsh_qc]
+conditions:
+  C4: {repeats: 1}   # full agent, qwen2.5:7b (local)
+  C5: {repeats: 1}   # full agent, qwen2.5:3b (local)
+driver_recall_k: [10, 25]

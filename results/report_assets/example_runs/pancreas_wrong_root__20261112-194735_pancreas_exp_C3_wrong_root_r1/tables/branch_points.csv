@@ -1,0 +1,7 @@
+fate_a,fate_b,branch_cell_type,shared_prob,branch_pseudotime
+Alpha,Beta,Epsilon,0.2434,0.809
+Delta,Beta,Delta,0.1255,0.922
+Epsilon,Beta,Epsilon,0.1074,0.809
+Epsilon,Alpha,Epsilon,0.099,0.809
+Delta,Alpha,Delta,0.0107,0.922
+Delta,Epsilon,Epsilon,0.0046,0.809

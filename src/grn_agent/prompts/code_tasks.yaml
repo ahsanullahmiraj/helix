@@ -1,0 +1,47 @@
+# Follow-up analyses answered by LLM-written code (extra E5, code analyst node).
+# Each task is checked deterministically (src/grn_agent/agents/code_analyst.py):
+#   rows:  result.json[result_key] is a list of objects with these fields; every
+#          (fate, TF) pair in "top drivers" (5 highest-rho TFs per fate) must appear once.
+#   files: files that must exist in out/.
+tasks:
+  - id: driver_dynamics
+    title: Driver activity along pseudotime
+    question: >
+      For each fate in input/tf_drivers.csv, take its 5 top driver TFs (the 5 rows of that
+      fate with the highest rho). Lineage cells of a fate are the cells whose largest fate
+      probability (argmax over the fate_<name> columns of input/cells.csv) is that fate.
+      For each (fate, TF) pair, compute the Spearman correlation between the TF's activity
+      (input/tf_activity.csv.gz) and pseudotime across the fate's lineage cells. Also plot,
+      with one panel per fate, the mean activity of its 5 TFs in 10 equal-width pseudotime
+      bins, and save the figure as out/driver_dynamics.png.
+    result_key: driver_dynamics
+    fields: {fate: str, tf: str, rho: corr, n_cells: int}
+    files: [driver_dynamics.png]
+
+  - id: driver_specificity
+    title: Driver activity in end-state cells vs progenitors
+    question: >
+      For each fate in input/tf_drivers.csv, take its 5 top driver TFs (the 5 rows of that
+      fate with the highest rho). For each (fate, TF) pair, compare the TF's activity in
+      the fate's end-state cells (input/cells.csv column terminal_fate equal to the fate)
+      with its activity in progenitor cells (column cell_role equal to "progenitor"):
+      diff = mean(end-state) - mean(progenitor), and the two-sided Mann-Whitney U p-value.
+      Save the rows also as out/driver_specificity.csv.
+    result_key: driver_specificity
+    fields: {fate: str, tf: str, diff: number, pval: prob}
+    files: [driver_specificity.csv]
+
+  - id: open_question
+    title: Open follow-up question
+    question: >
+      Ask one further question about this run's results that the two analyses above and
+      the agent's tables do not answer, and answer it with the data in input/. Good
+      questions compare fates, check a driver claim from a different angle, or test a
+      possible confounder (for example cell numbers per fate). Write result.json with
+      keys "question" (one sentence), "answer" (at most 600 characters, numbers rounded,
+      stating the finding itself), and "numbers": an object of at most 30 entries, each
+      {"value": <number>, "meaning": "<what exactly was computed, one short sentence>"}.
+      Save at least one figure (.png) or table (.csv) in out/.
+    result_key: null
+    fields: {}
+    files: []

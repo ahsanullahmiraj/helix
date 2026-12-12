@@ -1,0 +1,179 @@
+{
+  "runs": [
+    "20261112-194307_pancreas_exp_C3_clean_r1",
+    "20261112-195911_paul15_exp_C3_clean_r1",
+    "20261112-201025_pancreas_exp_C3_clean_r2",
+    "20261112-202302_paul15_exp_C3_clean_r2",
+    "20261112-203325_pancreas_exp_C3_clean_r3",
+    "20261112-204623_paul15_exp_C3_clean_r3"
+  ],
+  "top_n": 5,
+  "n_pairs": 84,
+  "llm": {
+    "calls": 69,
+    "prompt_tokens": 130863,
+    "completion_tokens": 9349,
+    "cost_usd": 0.044005
+  },
+  "llm_invalid_outputs": 4,
+  "pubmed_requests": {
+    "network": 0,
+    "cache": 282
+  },
+  "pancreas": {
+    "agent_top": {
+      "n": 20,
+      "supports": 3,
+      "contradicts": 0,
+      "mentioned": 3,
+      "no_evidence": 14,
+      "unverified": 0,
+      "search_failed": 0,
+      "supports_share": 0.15
+    },
+    "agent_top_not_gt": {
+      "n": 19,
+      "supports": 2,
+      "contradicts": 0,
+      "mentioned": 3,
+      "no_evidence": 14,
+      "unverified": 0,
+      "search_failed": 0,
+      "supports_share": 0.105
+    },
+    "agent_top_and_gt": {
+      "n": 1,
+      "supports": 1,
+      "contradicts": 0,
+      "mentioned": 0,
+      "no_evidence": 0,
+      "unverified": 0,
+      "search_failed": 0,
+      "supports_share": 1.0
+    },
+    "ground_truth": {
+      "n": 20,
+      "supports": 13,
+      "contradicts": 2,
+      "mentioned": 5,
+      "no_evidence": 0,
+      "unverified": 0,
+      "search_failed": 0,
+      "supports_share": 0.65
+    },
+    "ground_truth_specific": {
+      "n": 8,
+      "supports": 7,
+      "contradicts": 0,
+      "mentioned": 1,
+      "no_evidence": 0,
+      "unverified": 0,
+      "search_failed": 0,
+      "supports_share": 0.875
+    }
+  },
+  "paul15": {
+    "agent_top": {
+      "n": 42,
+      "supports": 9,
+      "contradicts": 0,
+      "mentioned": 17,
+      "no_evidence": 15,
+      "unverified": 1,
+      "search_failed": 0,
+      "supports_share": 0.214
+    },
+    "agent_top_not_gt": {
+      "n": 37,
+      "supports": 4,
+      "contradicts": 0,
+      "mentioned": 17,
+      "no_evidence": 15,
+      "unverified": 1,
+      "search_failed": 0,
+      "supports_share": 0.108
+    },
+    "agent_top_and_gt": {
+      "n": 5,
+      "supports": 5,
+      "contradicts": 0,
+      "mentioned": 0,
+      "no_evidence": 0,
+      "unverified": 0,
+      "search_failed": 0,
+      "supports_share": 1.0
+    },
+    "ground_truth": {
+      "n": 8,
+      "supports": 7,
+      "contradicts": 0,
+      "mentioned": 1,
+      "no_evidence": 0,
+      "unverified": 0,
+      "search_failed": 0,
+      "supports_share": 0.875
+    },
+    "ground_truth_specific": {
+      "n": 8,
+      "supports": 7,
+      "contradicts": 0,
+      "mentioned": 1,
+      "no_evidence": 0,
+      "unverified": 0,
+      "search_failed": 0,
+      "supports_share": 0.875
+    }
+  },
+  "all": {
+    "agent_top": {
+      "n": 62,
+      "supports": 12,
+      "contradicts": 0,
+      "mentioned": 20,
+      "no_evidence": 29,
+      "unverified": 1,
+      "search_failed": 0,
+      "supports_share": 0.194
+    },
+    "agent_top_not_gt": {
+      "n": 56,
+      "supports": 6,
+      "contradicts": 0,
+      "mentioned": 20,
+      "no_evidence": 29,
+      "unverified": 1,
+      "search_failed": 0,
+      "supports_share": 0.107
+    },
+    "agent_top_and_gt": {
+      "n": 6,
+      "supports": 6,
+      "contradicts": 0,
+      "mentioned": 0,
+      "no_evidence": 0,
+      "unverified": 0,
+      "search_failed": 0,
+      "supports_share": 1.0
+    },
+    "ground_truth": {
+      "n": 28,
+      "supports": 20,
+      "contradicts": 2,
+      "mentioned": 6,
+      "no_evidence": 0,
+      "unverified": 0,
+      "search_failed": 0,
+      "supports_share": 0.714
+    },
+    "ground_truth_specific": {
+      "n": 16,
+      "supports": 14,
+      "contradicts": 0,
+      "mentioned": 2,
+      "no_evidence": 0,
+      "unverified": 0,
+      "search_failed": 0,
+      "supports_share": 0.875
+    }
+  }
+}

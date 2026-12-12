@@ -1,0 +1,39 @@
+# Agent-visible prior knowledge for the paul15 dataset (mouse myeloid progenitors,
+# Lin- Kit+ Sca1- bone marrow cells). General marker genes from haematopoiesis:
+# haemoglobins and carbonic anhydrases for erythroid cells, platelet genes for
+# megakaryocytes, mast-cell/basophil proteases, granule proteins for granulocyte
+# progenitors, S100/lipocalin genes for neutrophils, Csf1r and related genes for
+# monocytes, MHC class II genes for dendritic cells.
+# Only genes present in the dataset are listed (it holds 3,451 genes).
+# Roles: progenitor (start), intermediate, terminal (end states).
+# abundance: rare marks populations expected to be small.
+# This file holds no labels and no driver-TF lists.
+dataset: paul15
+organism: mouse
+cell_types:
+  Progenitor:
+    role: progenitor
+    markers: [Cd34, Kit, Gata2]
+  Granulocyte-monocyte progenitor:
+    role: intermediate
+    markers: [Mpo, Elane, Prtn3, Ctsg]
+  Erythroid:
+    role: terminal
+    markers: [Hba-a2, Hbb-b1, Car1, Car2]
+  Megakaryocyte:
+    role: terminal
+    abundance: rare
+    markers: [Pf4, Itga2b, Gp9, Vwf]
+  Basophil:
+    role: terminal
+    markers: [Prss34, Mcpt8, Cpa3]
+  Monocyte:
+    role: terminal
+    markers: [Csf1r, Ly86, Mpeg1, F13a1, Ms4a6c]
+  Neutrophil:
+    role: terminal
+    markers: [Lcn2, S100a8, S100a9, Fcnb, Csf3r]
+  Dendritic cell:
+    role: terminal
+    abundance: rare
+    markers: [Cd74, H2-Aa]

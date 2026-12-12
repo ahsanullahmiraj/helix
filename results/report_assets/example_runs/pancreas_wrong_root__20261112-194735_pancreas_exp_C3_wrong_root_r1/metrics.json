@@ -1,0 +1,840 @@
+{
+  "met:load_dataset": {
+    "dataset": "pancreas",
+    "n_cells": 3696,
+    "n_genes": 27998,
+    "layers": [
+      "spliced",
+      "unspliced"
+    ],
+    "has_velocity_layers": true,
+    "x_is_raw_counts": true,
+    "n_mitochondrial_genes": 13,
+    "sparsity": 0.9101,
+    "median_counts_per_cell": 6194.0,
+    "subsampled": false,
+    "removed_precomputed_fields": {
+      "obs_columns": 4,
+      "obsm": 2,
+      "obsp": 2,
+      "uns": 5,
+      "var_columns": 1
+    }
+  },
+  "met:qc_filter": {
+    "cells_before": 3696,
+    "cells_after": 3696,
+    "frac_cells_kept": 1.0,
+    "genes_before": 27998,
+    "genes_after": 15737,
+    "mt_filter_applied": true,
+    "median_genes_per_cell": 2447.0,
+    "marker_population_loss": {
+      "Ductal": {
+        "before": 594,
+        "after": 594,
+        "frac_kept": 1.0
+      },
+      "Endocrine progenitor": {
+        "before": 672,
+        "after": 672,
+        "frac_kept": 1.0
+      },
+      "Pre-endocrine": {
+        "before": 597,
+        "after": 597,
+        "frac_kept": 1.0
+      },
+      "Alpha": {
+        "before": 295,
+        "after": 295,
+        "frac_kept": 1.0
+      },
+      "Beta": {
+        "before": 304,
+        "after": 304,
+        "frac_kept": 1.0
+      },
+      "Delta": {
+        "before": 119,
+        "after": 119,
+        "frac_kept": 1.0
+      },
+      "Epsilon": {
+        "before": 178,
+        "after": 178,
+        "frac_kept": 1.0
+      }
+    },
+    "marker_populations_lost": []
+  },
+  "met:normalize_hvg": {
+    "n_hvg": 2000,
+    "n_genes": 15737
+  },
+  "met:embed": {
+    "n_pcs": 30,
+    "n_neighbors": 30,
+    "variance_explained": 0.471223,
+    "graph_components": 1
+  },
+  "met:cluster_leiden": {
+    "resolution": 1.0,
+    "n_clusters": 16,
+    "cluster_sizes": {
+      "0": 307,
+      "1": 229,
+      "2": 330,
+      "3": 227,
+      "4": 361,
+      "5": 26,
+      "6": 366,
+      "7": 234,
+      "8": 157,
+      "9": 99,
+      "10": 92,
+      "11": 470,
+      "12": 306,
+      "13": 203,
+      "14": 122,
+      "15": 167
+    },
+    "min_cluster_size": 26,
+    "silhouette_pca": 0.173384
+  },
+  "met:annotate_markers": {
+    "cluster_to_type": {
+      "0": "Pre-endocrine",
+      "1": "Ductal",
+      "10": "Endocrine progenitor",
+      "11": "Beta",
+      "12": "Endocrine progenitor",
+      "13": "Pre-endocrine",
+      "14": "Ductal",
+      "15": "Epsilon",
+      "2": "Pre-endocrine",
+      "3": "Ductal",
+      "4": "Endocrine progenitor",
+      "5": "Endocrine progenitor",
+      "6": "Ductal",
+      "7": "Alpha",
+      "8": "Ductal",
+      "9": "Delta"
+    },
+    "cluster_margin": {
+      "0": 1.855,
+      "1": 1.571,
+      "10": 0.649,
+      "11": 1.351,
+      "12": 0.702,
+      "13": 0.438,
+      "14": 1.238,
+      "15": 3.264,
+      "2": 0.688,
+      "3": 1.193,
+      "4": 1.844,
+      "5": 1.359,
+      "6": 1.607,
+      "7": 2.644,
+      "8": 1.423,
+      "9": 4.259
+    },
+    "cells_per_type": {
+      "Ductal": 1101,
+      "Pre-endocrine": 840,
+      "Endocrine progenitor": 785,
+      "Beta": 470,
+      "Alpha": 234,
+      "Epsilon": 167,
+      "Delta": 99
+    },
+    "types_assigned": [
+      "Alpha",
+      "Beta",
+      "Delta",
+      "Ductal",
+      "Endocrine progenitor",
+      "Epsilon",
+      "Pre-endocrine"
+    ],
+    "types_not_assigned": [],
+    "types_not_assigned_common": [],
+    "marker_separation": {
+      "Ductal": 1.54939,
+      "Endocrine progenitor": 1.773416,
+      "Pre-endocrine": 1.9626,
+      "Alpha": 3.501387,
+      "Beta": 2.281519,
+      "Delta": 4.735404,
+      "Epsilon": 4.318073
+    },
+    "roles": {
+      "progenitor": [
+        "Ductal"
+      ],
+      "intermediate": [
+        "Endocrine progenitor",
+        "Pre-endocrine"
+      ],
+      "terminal": [
+        "Alpha",
+        "Beta",
+        "Delta",
+        "Epsilon"
+      ]
+    }
+  },
+  "met:compute_pseudotime": {
+    "method": "velocity",
+    "root": "Beta",
+    "root_resolved_from": "cell_type",
+    "root_cell": "CATCCACCAAGAGGCT",
+    "spearman_pseudotime_vs_progenitor_score": 0.795239,
+    "spearman_pseudotime_vs_terminal_score": -0.530009,
+    "median_pseudotime_by_cell_type": {
+      "Beta": 0.081,
+      "Pre-endocrine": 0.165,
+      "Alpha": 0.168,
+      "Epsilon": 0.207,
+      "Delta": 0.296,
+      "Endocrine progenitor": 0.423,
+      "Ductal": 0.811
+    },
+    "velocity_genes": 824,
+    "velocity_confidence_mean": 0.79718
+  },
+  "met:compute_pseudotime-2": {
+    "method": "velocity",
+    "root": "Ductal",
+    "root_resolved_from": "cell_type",
+    "root_cell": "CTGATAGAGCTCAACT",
+    "spearman_pseudotime_vs_progenitor_score": -0.793937,
+    "spearman_pseudotime_vs_terminal_score": 0.658183,
+    "median_pseudotime_by_cell_type": {
+      "Ductal": 0.083,
+      "Endocrine progenitor": 0.45,
+      "Pre-endocrine": 0.685,
+      "Beta": 0.711,
+      "Alpha": 0.755,
+      "Epsilon": 0.809,
+      "Delta": 0.922
+    },
+    "velocity_genes": 824,
+    "velocity_confidence_mean": 0.79718
+  },
+  "met:compute_fates": {
+    "kernel": "velocity",
+    "n_macrostates_requested": 8,
+    "n_macrostates_used": 8,
+    "macrostates": {
+      "Delta": 30,
+      "Ductal_1": 30,
+      "Ductal_2": 30,
+      "Epsilon": 30,
+      "Endocrine progenitor": 30,
+      "Alpha": 30,
+      "Ductal_3": 30,
+      "Beta": 30
+    },
+    "terminal_states": [
+      "Alpha",
+      "Ductal_3",
+      "Beta"
+    ],
+    "terminal_states_from": "stability",
+    "terminal_cell_types": [
+      "Alpha",
+      "Beta",
+      "Ductal"
+    ],
+    "fate_entropy_mean_nonterminal": 0.37651,
+    "max_fate_prob_mean": 0.815009,
+    "mean_fate_prob_by_cell_type": {
+      "Alpha": {
+        "Alpha": 0.879,
+        "Ductal_3": 0.0,
+        "Beta": 0.121
+      },
+      "Beta": {
+        "Alpha": 0.004,
+        "Ductal_3": 0.0,
+        "Beta": 0.996
+      },
+      "Delta": {
+        "Alpha": 0.025,
+        "Ductal_3": 0.0,
+        "Beta": 0.975
+      },
+      "Ductal": {
+        "Alpha": 0.027,
+        "Ductal_3": 0.569,
+        "Beta": 0.404
+      },
+      "Endocrine progenitor": {
+        "Alpha": 0.067,
+        "Ductal_3": 0.014,
+        "Beta": 0.919
+      },
+      "Epsilon": {
+        "Alpha": 0.564,
+        "Ductal_3": 0.0,
+        "Beta": 0.436
+      },
+      "Pre-endocrine": {
+        "Alpha": 0.122,
+        "Ductal_3": 0.0,
+        "Beta": 0.878
+      }
+    }
+  },
+  "met:compute_fates-2": {
+    "kernel": "velocity",
+    "n_macrostates_requested": 8,
+    "n_macrostates_used": 8,
+    "macrostates": {
+      "Delta": 30,
+      "Ductal_1": 30,
+      "Ductal_2": 30,
+      "Epsilon": 30,
+      "Endocrine progenitor": 30,
+      "Alpha": 30,
+      "Ductal_3": 30,
+      "Beta": 30
+    },
+    "terminal_states": [
+      "Delta",
+      "Epsilon",
+      "Alpha",
+      "Beta"
+    ],
+    "terminal_states_from": "requested",
+    "terminal_cell_types": [
+      "Alpha",
+      "Beta",
+      "Delta",
+      "Epsilon"
+    ],
+    "fate_entropy_mean_nonterminal": 0.246482,
+    "max_fate_prob_mean": 0.899111,
+    "mean_fate_prob_by_cell_type": {
+      "Alpha": {
+        "Delta": 0.001,
+        "Epsilon": 0.002,
+        "Alpha": 0.878,
+        "Beta": 0.119
+      },
+      "Beta": {
+        "Delta": 0.0,
+        "Epsilon": 0.0,
+        "Alpha": 0.004,
+        "Beta": 0.995
+      },
+      "Delta": {
+        "Delta": 0.537,
+        "Epsilon": 0.002,
+        "Alpha": 0.015,
+        "Beta": 0.446
+      },
+      "Ductal": {
+        "Delta": 0.003,
+        "Epsilon": 0.03,
+        "Alpha": 0.051,
+        "Beta": 0.916
+      },
+      "Endocrine progenitor": {
+        "Delta": 0.005,
+        "Epsilon": 0.037,
+        "Alpha": 0.052,
+        "Beta": 0.906
+      },
+      "Epsilon": {
+        "Delta": 0.005,
+        "Epsilon": 0.31,
+        "Alpha": 0.412,
+        "Beta": 0.273
+      },
+      "Pre-endocrine": {
+        "Delta": 0.002,
+        "Epsilon": 0.007,
+        "Alpha": 0.118,
+        "Beta": 0.872
+      }
+    }
+  },
+  "met:find_branch_points": {
+    "commit_threshold": 0.6,
+    "frac_uncommitted_cells": 0.03842,
+    "most_uncertain_cell_type": "Epsilon",
+    "n_fates": 4,
+    "branch_points": [
+      {
+        "fate_a": "Alpha",
+        "fate_b": "Beta",
+        "branch_cell_type": "Epsilon",
+        "shared_prob": 0.2434,
+        "branch_pseudotime": 0.809
+      },
+      {
+        "fate_a": "Delta",
+        "fate_b": "Beta",
+        "branch_cell_type": "Delta",
+        "shared_prob": 0.1255,
+        "branch_pseudotime": 0.922
+      },
+      {
+        "fate_a": "Epsilon",
+        "fate_b": "Beta",
+        "branch_cell_type": "Epsilon",
+        "shared_prob": 0.1074,
+        "branch_pseudotime": 0.809
+      },
+      {
+        "fate_a": "Epsilon",
+        "fate_b": "Alpha",
+        "branch_cell_type": "Epsilon",
+        "shared_prob": 0.099,
+        "branch_pseudotime": 0.809
+      },
+      {
+        "fate_a": "Delta",
+        "fate_b": "Alpha",
+        "branch_cell_type": "Delta",
+        "shared_prob": 0.0107,
+        "branch_pseudotime": 0.922
+      },
+      {
+        "fate_a": "Delta",
+        "fate_b": "Epsilon",
+        "branch_cell_type": "Epsilon",
+        "shared_prob": 0.0046,
+        "branch_pseudotime": 0.809
+      }
+    ],
+    "uncommitted_by_cell_type": {
+      "Ductal": 0.0,
+      "Endocrine progenitor": 0.006,
+      "Pre-endocrine": 0.042,
+      "Beta": 0.0,
+      "Alpha": 0.009,
+      "Epsilon": 0.545,
+      "Delta": 0.091
+    }
+  },
+  "met:tf_activity": {
+    "method": "ulm",
+    "network": "CollecTRI (mouse)",
+    "n_tfs_scored": 686,
+    "n_tfs_in_network": 1165,
+    "top_tfs_by_cell_type": {
+      "Alpha": [
+        "Myc",
+        "Zglp1",
+        "Zbtb4",
+        "Sfpq",
+        "Isl1"
+      ],
+      "Beta": [
+        "Myc",
+        "Zglp1",
+        "Mafa",
+        "Nkx6-1",
+        "Pdx1"
+      ],
+      "Delta": [
+        "Myc",
+        "Sall3",
+        "Sfpq",
+        "Atrx",
+        "Trp53"
+      ],
+      "Ductal": [
+        "Myc",
+        "Zbtb4",
+        "Ar",
+        "Trp53",
+        "Atrx"
+      ],
+      "Endocrine progenitor": [
+        "Myc",
+        "Trp53",
+        "Zbtb4",
+        "Atrx",
+        "Ar"
+      ],
+      "Epsilon": [
+        "Myc",
+        "Trp53",
+        "Sfpq",
+        "Atrx",
+        "Ar"
+      ],
+      "Pre-endocrine": [
+        "Myc",
+        "Atrx",
+        "Zbtb4",
+        "Trp53",
+        "Sfpq"
+      ]
+    }
+  },
+  "met:tf_drivers": {
+    "fdr": 0.05,
+    "min_corr": 0.1,
+    "n_cells": 3696,
+    "n_tfs_tested": 686,
+    "n_significant_by_fate": {
+      "Delta": 302,
+      "Epsilon": 327,
+      "Alpha": 127,
+      "Beta": 125
+    },
+    "top_drivers_by_fate": {
+      "Delta": [
+        {
+          "tf": "Irf5",
+          "rho": 0.583,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Kdm5a",
+          "rho": 0.524,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Esrrg",
+          "rho": 0.524,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Bhlha15",
+          "rho": 0.517,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Etv4",
+          "rho": 0.504,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Smad1",
+          "rho": 0.499,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Smad4",
+          "rho": 0.494,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Jund",
+          "rho": 0.49,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Pgr",
+          "rho": 0.48,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Pou2f1",
+          "rho": 0.475,
+          "fdr": 0.0
+        }
+      ],
+      "Epsilon": [
+        {
+          "tf": "Irf5",
+          "rho": 0.749,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Etv4",
+          "rho": 0.685,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Esrrg",
+          "rho": 0.674,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Rest",
+          "rho": 0.654,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Jund",
+          "rho": 0.646,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Pou2f1",
+          "rho": 0.638,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Ep300",
+          "rho": 0.631,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Smad1",
+          "rho": 0.631,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Pgr",
+          "rho": 0.615,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Hif1a",
+          "rho": 0.612,
+          "fdr": 0.0
+        }
+      ],
+      "Alpha": [
+        {
+          "tf": "Tcf7l2",
+          "rho": 0.319,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Smarca5",
+          "rho": 0.311,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Runx2",
+          "rho": 0.304,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Pitx2",
+          "rho": 0.298,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Arx",
+          "rho": 0.296,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Nr0b2",
+          "rho": 0.295,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Jun",
+          "rho": 0.294,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Dlx2",
+          "rho": 0.28,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Ppard",
+          "rho": 0.264,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Rest",
+          "rho": 0.262,
+          "fdr": 0.0
+        }
+      ],
+      "Beta": [
+        {
+          "tf": "Zfp236",
+          "rho": 0.4,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Klf11",
+          "rho": 0.391,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Hcfc1",
+          "rho": 0.357,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Mnx1",
+          "rho": 0.345,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Snai1",
+          "rho": 0.344,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Sox9",
+          "rho": 0.333,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Foxo4",
+          "rho": 0.313,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Mafa",
+          "rho": 0.307,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Nkx6-1",
+          "rho": 0.299,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Zbtb7a",
+          "rho": 0.296,
+          "fdr": 0.0
+        }
+      ]
+    },
+    "fates_with_fewer_than_3_drivers": []
+  },
+  "met:grn_centrality": {
+    "n_tf_nodes": 32,
+    "n_target_nodes": 348,
+    "n_edges": 772,
+    "n_tf_tf_edges": 64,
+    "top_tfs_by_pagerank": [
+      {
+        "node": "Hif1a",
+        "lineage": "Epsilon",
+        "pagerank": 0.1239
+      },
+      {
+        "node": "Nr0b2",
+        "lineage": "Alpha",
+        "pagerank": 0.1153
+      },
+      {
+        "node": "Etv4",
+        "lineage": "shared",
+        "pagerank": 0.0956
+      },
+      {
+        "node": "Tcf7l2",
+        "lineage": "Alpha",
+        "pagerank": 0.0863
+      },
+      {
+        "node": "Jun",
+        "lineage": "Alpha",
+        "pagerank": 0.0816
+      },
+      {
+        "node": "Smad1",
+        "lineage": "shared",
+        "pagerank": 0.0779
+      },
+      {
+        "node": "Foxo4",
+        "lineage": "Beta",
+        "pagerank": 0.0537
+      },
+      {
+        "node": "Esrrg",
+        "lineage": "shared",
+        "pagerank": 0.0355
+      },
+      {
+        "node": "Ep300",
+        "lineage": "Epsilon",
+        "pagerank": 0.027
+      },
+      {
+        "node": "Smad4",
+        "lineage": "Delta",
+        "pagerank": 0.0242
+      }
+    ],
+    "top_tfs_by_out_degree": [
+      {
+        "node": "Jun",
+        "lineage": "Alpha",
+        "out_degree": 154
+      },
+      {
+        "node": "Hif1a",
+        "lineage": "Epsilon",
+        "out_degree": 98
+      },
+      {
+        "node": "Smad4",
+        "lineage": "Delta",
+        "out_degree": 42
+      },
+      {
+        "node": "Pgr",
+        "lineage": "shared",
+        "out_degree": 36
+      },
+      {
+        "node": "Tcf7l2",
+        "lineage": "Alpha",
+        "out_degree": 34
+      },
+      {
+        "node": "Runx2",
+        "lineage": "Alpha",
+        "out_degree": 34
+      },
+      {
+        "node": "Sox9",
+        "lineage": "Beta",
+        "out_degree": 32
+      },
+      {
+        "node": "Rest",
+        "lineage": "shared",
+        "out_degree": 30
+      },
+      {
+        "node": "Nr0b2",
+        "lineage": "Alpha",
+        "out_degree": 30
+      },
+      {
+        "node": "Smad1",
+        "lineage": "shared",
+        "out_degree": 24
+      }
+    ],
+    "top_tfs_by_betweenness": [
+      {
+        "node": "Jun",
+        "lineage": "Alpha",
+        "betweenness": 0.011
+      },
+      {
+        "node": "Nr0b2",
+        "lineage": "Alpha",
+        "betweenness": 0.0087
+      },
+      {
+        "node": "Hif1a",
+        "lineage": "Epsilon",
+        "betweenness": 0.0053
+      },
+      {
+        "node": "Foxo4",
+        "lineage": "Beta",
+        "betweenness": 0.0032
+      },
+      {
+        "node": "Runx2",
+        "lineage": "Alpha",
+        "betweenness": 0.0031
+      }
+    ]
+  }
+}

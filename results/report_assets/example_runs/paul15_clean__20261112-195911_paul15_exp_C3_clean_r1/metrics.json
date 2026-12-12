@@ -1,0 +1,1324 @@
+{
+  "met:load_dataset": {
+    "dataset": "paul15",
+    "n_cells": 2730,
+    "n_genes": 3451,
+    "layers": [],
+    "has_velocity_layers": false,
+    "x_is_raw_counts": true,
+    "n_mitochondrial_genes": 0,
+    "sparsity": 0.7467,
+    "median_counts_per_cell": 1940.5,
+    "subsampled": false,
+    "removed_precomputed_fields": {
+      "obs_columns": 1,
+      "obsm": 0,
+      "obsp": 0,
+      "uns": 1,
+      "var_columns": 0
+    }
+  },
+  "met:qc_filter": {
+    "cells_before": 2730,
+    "cells_after": 2730,
+    "frac_cells_kept": 1.0,
+    "genes_before": 3451,
+    "genes_after": 3451,
+    "mt_filter_applied": false,
+    "median_genes_per_cell": 872.0,
+    "marker_population_loss": {
+      "Progenitor": {
+        "before": 116,
+        "after": 116,
+        "frac_kept": 1.0
+      },
+      "Granulocyte-monocyte progenitor": {
+        "before": 466,
+        "after": 466,
+        "frac_kept": 1.0
+      },
+      "Erythroid": {
+        "before": 233,
+        "after": 233,
+        "frac_kept": 1.0
+      },
+      "Megakaryocyte": {
+        "before": 107,
+        "after": 107,
+        "frac_kept": 1.0
+      },
+      "Basophil": {
+        "before": 82,
+        "after": 82,
+        "frac_kept": 1.0
+      },
+      "Monocyte": {
+        "before": 231,
+        "after": 231,
+        "frac_kept": 1.0
+      },
+      "Neutrophil": {
+        "before": 70,
+        "after": 70,
+        "frac_kept": 1.0
+      },
+      "Dendritic cell": {
+        "before": 90,
+        "after": 90,
+        "frac_kept": 1.0
+      }
+    },
+    "marker_populations_lost": []
+  },
+  "met:normalize_hvg": {
+    "n_hvg": 2000,
+    "n_genes": 3451
+  },
+  "met:embed": {
+    "n_pcs": 30,
+    "n_neighbors": 30,
+    "variance_explained": 0.224688,
+    "graph_components": 1
+  },
+  "met:cluster_leiden": {
+    "resolution": 1.0,
+    "n_clusters": 11,
+    "cluster_sizes": {
+      "0": 263,
+      "1": 481,
+      "2": 340,
+      "3": 291,
+      "4": 386,
+      "5": 234,
+      "6": 152,
+      "7": 271,
+      "8": 252,
+      "9": 31,
+      "10": 29
+    },
+    "min_cluster_size": 29,
+    "silhouette_pca": 0.102868
+  },
+  "met:annotate_markers": {
+    "cluster_to_type": {
+      "0": "Progenitor",
+      "1": "Monocyte",
+      "10": "Dendritic cell",
+      "2": "Progenitor",
+      "3": "Erythroid",
+      "4": "Granulocyte-monocyte progenitor",
+      "5": "Erythroid",
+      "6": "Megakaryocyte",
+      "7": "Erythroid",
+      "8": "Erythroid",
+      "9": "Dendritic cell"
+    },
+    "cluster_margin": {
+      "0": 0.432,
+      "1": 0.482,
+      "10": 7.713,
+      "2": 0.374,
+      "3": 1.22,
+      "4": 0.341,
+      "5": 0.559,
+      "6": 0.818,
+      "7": 1.225,
+      "8": 0.918,
+      "9": 0.139
+    },
+    "cells_per_type": {
+      "Erythroid": 1048,
+      "Progenitor": 603,
+      "Monocyte": 481,
+      "Granulocyte-monocyte progenitor": 386,
+      "Megakaryocyte": 152,
+      "Dendritic cell": 60
+    },
+    "types_assigned": [
+      "Dendritic cell",
+      "Erythroid",
+      "Granulocyte-monocyte progenitor",
+      "Megakaryocyte",
+      "Monocyte",
+      "Progenitor"
+    ],
+    "types_not_assigned": [
+      "Basophil",
+      "Neutrophil"
+    ],
+    "types_not_assigned_common": [
+      "Basophil",
+      "Neutrophil"
+    ],
+    "marker_separation": {
+      "Progenitor": 1.033947,
+      "Granulocyte-monocyte progenitor": 1.822571,
+      "Erythroid": 1.302679,
+      "Megakaryocyte": 2.120845,
+      "Basophil": 1.290815,
+      "Monocyte": 1.758778,
+      "Neutrophil": 1.363044,
+      "Dendritic cell": 8.433463
+    },
+    "roles": {
+      "progenitor": [
+        "Progenitor"
+      ],
+      "intermediate": [
+        "Granulocyte-monocyte progenitor"
+      ],
+      "terminal": [
+        "Erythroid",
+        "Megakaryocyte",
+        "Basophil",
+        "Monocyte",
+        "Neutrophil",
+        "Dendritic cell"
+      ]
+    }
+  },
+  "met:cluster_leiden-2": {
+    "resolution": 1.8,
+    "n_clusters": 17,
+    "cluster_sizes": {
+      "0": 287,
+      "1": 245,
+      "2": 152,
+      "3": 70,
+      "4": 307,
+      "5": 202,
+      "6": 202,
+      "7": 68,
+      "8": 192,
+      "9": 62,
+      "10": 240,
+      "11": 200,
+      "12": 101,
+      "13": 106,
+      "14": 236,
+      "15": 31,
+      "16": 29
+    },
+    "min_cluster_size": 29,
+    "silhouette_pca": 0.080013
+  },
+  "met:annotate_markers-2": {
+    "cluster_to_type": {
+      "0": "Progenitor",
+      "1": "Monocyte",
+      "10": "Progenitor",
+      "11": "Erythroid",
+      "12": "Megakaryocyte",
+      "13": "Progenitor",
+      "14": "Monocyte",
+      "15": "Dendritic cell",
+      "16": "Dendritic cell",
+      "2": "Erythroid",
+      "3": "Granulocyte-monocyte progenitor",
+      "4": "Granulocyte-monocyte progenitor",
+      "5": "Erythroid",
+      "6": "Erythroid",
+      "7": "Erythroid",
+      "8": "Erythroid",
+      "9": "Basophil"
+    },
+    "cluster_margin": {
+      "0": 0.374,
+      "1": 0.647,
+      "10": 0.143,
+      "11": 1.168,
+      "12": 2.049,
+      "13": 0.38,
+      "14": 0.226,
+      "15": 0.139,
+      "16": 7.713,
+      "2": 1.068,
+      "3": 0.036,
+      "4": 0.394,
+      "5": 0.674,
+      "6": 1.443,
+      "7": 0.744,
+      "8": 0.929,
+      "9": 1.911
+    },
+    "cells_per_type": {
+      "Erythroid": 1016,
+      "Progenitor": 633,
+      "Monocyte": 481,
+      "Granulocyte-monocyte progenitor": 377,
+      "Megakaryocyte": 101,
+      "Basophil": 62,
+      "Dendritic cell": 60
+    },
+    "types_assigned": [
+      "Basophil",
+      "Dendritic cell",
+      "Erythroid",
+      "Granulocyte-monocyte progenitor",
+      "Megakaryocyte",
+      "Monocyte",
+      "Progenitor"
+    ],
+    "types_not_assigned": [
+      "Neutrophil"
+    ],
+    "types_not_assigned_common": [
+      "Neutrophil"
+    ],
+    "marker_separation": {
+      "Progenitor": 1.439113,
+      "Granulocyte-monocyte progenitor": 1.662225,
+      "Erythroid": 1.545864,
+      "Megakaryocyte": 2.798672,
+      "Basophil": 3.367157,
+      "Monocyte": 1.778085,
+      "Neutrophil": 1.458771,
+      "Dendritic cell": 8.455412
+    },
+    "roles": {
+      "progenitor": [
+        "Progenitor"
+      ],
+      "intermediate": [
+        "Granulocyte-monocyte progenitor"
+      ],
+      "terminal": [
+        "Erythroid",
+        "Megakaryocyte",
+        "Basophil",
+        "Monocyte",
+        "Neutrophil",
+        "Dendritic cell"
+      ]
+    }
+  },
+  "met:cluster_leiden-3": {
+    "resolution": 2.6,
+    "n_clusters": 22,
+    "cluster_sizes": {
+      "0": 253,
+      "1": 189,
+      "2": 216,
+      "3": 103,
+      "4": 153,
+      "5": 80,
+      "6": 107,
+      "7": 25,
+      "8": 137,
+      "9": 147,
+      "10": 86,
+      "11": 105,
+      "12": 86,
+      "13": 222,
+      "14": 116,
+      "15": 185,
+      "16": 98,
+      "17": 122,
+      "18": 159,
+      "19": 31,
+      "20": 81,
+      "21": 29
+    },
+    "min_cluster_size": 25,
+    "silhouette_pca": 0.067603
+  },
+  "met:annotate_markers-3": {
+    "cluster_to_type": {
+      "0": "Progenitor",
+      "1": "Erythroid",
+      "10": "Erythroid",
+      "11": "Erythroid",
+      "12": "Basophil",
+      "13": "Granulocyte-monocyte progenitor",
+      "14": "Progenitor",
+      "15": "Erythroid",
+      "16": "Megakaryocyte",
+      "17": "Progenitor",
+      "18": "Monocyte",
+      "19": "Dendritic cell",
+      "2": "Monocyte",
+      "20": "Monocyte",
+      "21": "Dendritic cell",
+      "3": "Monocyte",
+      "4": "Erythroid",
+      "5": "Neutrophil",
+      "6": "Granulocyte-monocyte progenitor",
+      "7": "Erythroid",
+      "8": "Erythroid",
+      "9": "Erythroid"
+    },
+    "cluster_margin": {
+      "0": 0.357,
+      "1": 0.65,
+      "10": 0.874,
+      "11": 1.056,
+      "12": 1.274,
+      "13": 0.316,
+      "14": 0.423,
+      "15": 1.161,
+      "16": 2.107,
+      "17": 0.665,
+      "18": 0.672,
+      "19": 0.139,
+      "2": 0.268,
+      "20": 0.385,
+      "21": 7.713,
+      "3": 0.942,
+      "4": 1.06,
+      "5": 0.22,
+      "6": 0.807,
+      "7": 0.79,
+      "8": 1.623,
+      "9": 0.92
+    },
+    "cells_per_type": {
+      "Erythroid": 1027,
+      "Monocyte": 559,
+      "Progenitor": 491,
+      "Granulocyte-monocyte progenitor": 329,
+      "Megakaryocyte": 98,
+      "Basophil": 86,
+      "Neutrophil": 80,
+      "Dendritic cell": 60
+    },
+    "types_assigned": [
+      "Basophil",
+      "Dendritic cell",
+      "Erythroid",
+      "Granulocyte-monocyte progenitor",
+      "Megakaryocyte",
+      "Monocyte",
+      "Neutrophil",
+      "Progenitor"
+    ],
+    "types_not_assigned": [],
+    "types_not_assigned_common": [],
+    "marker_separation": {
+      "Progenitor": 1.237793,
+      "Granulocyte-monocyte progenitor": 1.685629,
+      "Erythroid": 1.704773,
+      "Megakaryocyte": 2.865447,
+      "Basophil": 2.539261,
+      "Monocyte": 1.647004,
+      "Neutrophil": 1.696106,
+      "Dendritic cell": 8.444569
+    },
+    "roles": {
+      "progenitor": [
+        "Progenitor"
+      ],
+      "intermediate": [
+        "Granulocyte-monocyte progenitor"
+      ],
+      "terminal": [
+        "Erythroid",
+        "Megakaryocyte",
+        "Basophil",
+        "Monocyte",
+        "Neutrophil",
+        "Dendritic cell"
+      ]
+    }
+  },
+  "met:compute_pseudotime": {
+    "method": "dpt",
+    "root": "Progenitor",
+    "root_resolved_from": "cell_type",
+    "root_cell": "W38910",
+    "spearman_pseudotime_vs_progenitor_score": -0.453361,
+    "spearman_pseudotime_vs_terminal_score": 0.184266,
+    "median_pseudotime_by_cell_type": {
+      "Megakaryocyte": 0.147,
+      "Progenitor": 0.154,
+      "Basophil": 0.245,
+      "Monocyte": 0.493,
+      "Dendritic cell": 0.496,
+      "Erythroid": 0.519,
+      "Granulocyte-monocyte progenitor": 0.52,
+      "Neutrophil": 0.548
+    }
+  },
+  "met:compute_fates": {
+    "kernel": "pseudotime",
+    "n_macrostates_requested": 10,
+    "n_macrostates_used": 10,
+    "macrostates": {
+      "Dendritic cell_1": 30,
+      "Dendritic cell_2": 30,
+      "Megakaryocyte": 30,
+      "Progenitor": 30,
+      "Erythroid_1": 30,
+      "Monocyte_1": 30,
+      "Erythroid_2": 30,
+      "Erythroid_3": 30,
+      "Granulocyte-monocyte progenitor": 30,
+      "Monocyte_2": 30
+    },
+    "terminal_states": [
+      "Dendritic cell_1",
+      "Dendritic cell_2",
+      "Erythroid_2",
+      "Erythroid_3",
+      "Granulocyte-monocyte progenitor"
+    ],
+    "terminal_states_from": "stability",
+    "terminal_cell_types": [
+      "Dendritic cell",
+      "Erythroid",
+      "Granulocyte-monocyte progenitor"
+    ],
+    "fate_entropy_mean_nonterminal": 0.334546,
+    "max_fate_prob_mean": 0.772901,
+    "mean_fate_prob_by_cell_type": {
+      "Basophil": {
+        "Dendritic cell_1": 0.063,
+        "Dendritic cell_2": 0.032,
+        "Erythroid_2": 0.019,
+        "Erythroid_3": 0.022,
+        "Granulocyte-monocyte progenitor": 0.864
+      },
+      "Dendritic cell": {
+        "Dendritic cell_1": 0.484,
+        "Dendritic cell_2": 0.513,
+        "Erythroid_2": 0.0,
+        "Erythroid_3": 0.0,
+        "Granulocyte-monocyte progenitor": 0.002
+      },
+      "Erythroid": {
+        "Dendritic cell_1": 0.001,
+        "Dendritic cell_2": 0.0,
+        "Erythroid_2": 0.461,
+        "Erythroid_3": 0.531,
+        "Granulocyte-monocyte progenitor": 0.006
+      },
+      "Granulocyte-monocyte progenitor": {
+        "Dendritic cell_1": 0.02,
+        "Dendritic cell_2": 0.001,
+        "Erythroid_2": 0.0,
+        "Erythroid_3": 0.0,
+        "Granulocyte-monocyte progenitor": 0.978
+      },
+      "Megakaryocyte": {
+        "Dendritic cell_1": 0.045,
+        "Dendritic cell_2": 0.033,
+        "Erythroid_2": 0.11,
+        "Erythroid_3": 0.104,
+        "Granulocyte-monocyte progenitor": 0.708
+      },
+      "Monocyte": {
+        "Dendritic cell_1": 0.06,
+        "Dendritic cell_2": 0.003,
+        "Erythroid_2": 0.001,
+        "Erythroid_3": 0.001,
+        "Granulocyte-monocyte progenitor": 0.935
+      },
+      "Neutrophil": {
+        "Dendritic cell_1": 0.019,
+        "Dendritic cell_2": 0.001,
+        "Erythroid_2": 0.0,
+        "Erythroid_3": 0.0,
+        "Granulocyte-monocyte progenitor": 0.98
+      },
+      "Progenitor": {
+        "Dendritic cell_1": 0.049,
+        "Dendritic cell_2": 0.037,
+        "Erythroid_2": 0.121,
+        "Erythroid_3": 0.151,
+        "Granulocyte-monocyte progenitor": 0.642
+      }
+    }
+  },
+  "met:compute_fates-2": {
+    "kernel": "pseudotime",
+    "n_macrostates_requested": 16,
+    "n_macrostates_used": 16,
+    "macrostates": {
+      "Dendritic cell_1": 30,
+      "Dendritic cell_2": 30,
+      "Megakaryocyte": 30,
+      "Basophil": 30,
+      "Neutrophil": 30,
+      "Erythroid_1": 30,
+      "Erythroid_2": 30,
+      "Erythroid_3": 30,
+      "Monocyte_1": 30,
+      "Progenitor_1": 30,
+      "Progenitor_2": 30,
+      "Progenitor_3": 30,
+      "Erythroid_4": 30,
+      "Granulocyte-monocyte progenitor": 30,
+      "Monocyte_2": 30,
+      "Erythroid_5": 30
+    },
+    "terminal_states": [
+      "Dendritic cell_1",
+      "Dendritic cell_2"
+    ],
+    "terminal_states_from": "stability",
+    "terminal_cell_types": [
+      "Dendritic cell"
+    ],
+    "fate_entropy_mean_nonterminal": 0.415451,
+    "max_fate_prob_mean": 0.916037,
+    "mean_fate_prob_by_cell_type": {
+      "Basophil": {
+        "Dendritic cell_1": 0.915,
+        "Dendritic cell_2": 0.085
+      },
+      "Dendritic cell": {
+        "Dendritic cell_1": 0.487,
+        "Dendritic cell_2": 0.513
+      },
+      "Erythroid": {
+        "Dendritic cell_1": 0.894,
+        "Dendritic cell_2": 0.106
+      },
+      "Granulocyte-monocyte progenitor": {
+        "Dendritic cell_1": 0.944,
+        "Dendritic cell_2": 0.056
+      },
+      "Megakaryocyte": {
+        "Dendritic cell_1": 0.905,
+        "Dendritic cell_2": 0.095
+      },
+      "Monocyte": {
+        "Dendritic cell_1": 0.945,
+        "Dendritic cell_2": 0.055
+      },
+      "Neutrophil": {
+        "Dendritic cell_1": 0.945,
+        "Dendritic cell_2": 0.055
+      },
+      "Progenitor": {
+        "Dendritic cell_1": 0.899,
+        "Dendritic cell_2": 0.101
+      }
+    }
+  },
+  "met:compute_fates-3": {
+    "kernel": "pseudotime",
+    "n_macrostates_requested": 16,
+    "n_macrostates_used": 16,
+    "macrostates": {
+      "Dendritic cell_1": 30,
+      "Dendritic cell_2": 30,
+      "Megakaryocyte": 30,
+      "Basophil": 30,
+      "Neutrophil": 30,
+      "Erythroid_1": 30,
+      "Erythroid_2": 30,
+      "Erythroid_3": 30,
+      "Monocyte_1": 30,
+      "Progenitor_1": 30,
+      "Progenitor_2": 30,
+      "Progenitor_3": 30,
+      "Erythroid_4": 30,
+      "Granulocyte-monocyte progenitor": 30,
+      "Monocyte_2": 30,
+      "Erythroid_5": 30
+    },
+    "terminal_states": [
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Basophil",
+      "Neutrophil",
+      "Erythroid",
+      "Monocyte"
+    ],
+    "terminal_states_from": "requested",
+    "terminal_cell_types": [
+      "Basophil",
+      "Dendritic cell",
+      "Erythroid",
+      "Megakaryocyte",
+      "Monocyte",
+      "Neutrophil"
+    ],
+    "fate_entropy_mean_nonterminal": 0.327748,
+    "max_fate_prob_mean": 0.757374,
+    "mean_fate_prob_by_cell_type": {
+      "Basophil": {
+        "Dendritic cell": 0.029,
+        "Megakaryocyte": 0.012,
+        "Basophil": 0.536,
+        "Neutrophil": 0.225,
+        "Erythroid": 0.016,
+        "Monocyte": 0.181
+      },
+      "Dendritic cell": {
+        "Dendritic cell": 0.978,
+        "Megakaryocyte": 0.001,
+        "Basophil": 0.002,
+        "Neutrophil": 0.007,
+        "Erythroid": 0.001,
+        "Monocyte": 0.009
+      },
+      "Erythroid": {
+        "Dendritic cell": 0.001,
+        "Megakaryocyte": 0.003,
+        "Basophil": 0.002,
+        "Neutrophil": 0.002,
+        "Erythroid": 0.99,
+        "Monocyte": 0.002
+      },
+      "Granulocyte-monocyte progenitor": {
+        "Dendritic cell": 0.009,
+        "Megakaryocyte": 0.001,
+        "Basophil": 0.006,
+        "Neutrophil": 0.671,
+        "Erythroid": 0.001,
+        "Monocyte": 0.313
+      },
+      "Megakaryocyte": {
+        "Dendritic cell": 0.02,
+        "Megakaryocyte": 0.533,
+        "Basophil": 0.042,
+        "Neutrophil": 0.133,
+        "Erythroid": 0.132,
+        "Monocyte": 0.14
+      },
+      "Monocyte": {
+        "Dendritic cell": 0.018,
+        "Megakaryocyte": 0.001,
+        "Basophil": 0.004,
+        "Neutrophil": 0.381,
+        "Erythroid": 0.001,
+        "Monocyte": 0.595
+      },
+      "Neutrophil": {
+        "Dendritic cell": 0.004,
+        "Megakaryocyte": 0.0,
+        "Basophil": 0.002,
+        "Neutrophil": 0.884,
+        "Erythroid": 0.0,
+        "Monocyte": 0.11
+      },
+      "Progenitor": {
+        "Dendritic cell": 0.044,
+        "Megakaryocyte": 0.051,
+        "Basophil": 0.1,
+        "Neutrophil": 0.265,
+        "Erythroid": 0.258,
+        "Monocyte": 0.282
+      }
+    }
+  },
+  "met:find_branch_points": {
+    "commit_threshold": 0.6,
+    "frac_uncommitted_cells": 0.341392,
+    "most_uncertain_cell_type": "Progenitor",
+    "n_fates": 6,
+    "branch_points": [
+      {
+        "fate_a": "Neutrophil",
+        "fate_b": "Monocyte",
+        "branch_cell_type": "Monocyte",
+        "shared_prob": 0.368,
+        "branch_pseudotime": 0.493
+      },
+      {
+        "fate_a": "Basophil",
+        "fate_b": "Neutrophil",
+        "branch_cell_type": "Basophil",
+        "shared_prob": 0.1383,
+        "branch_pseudotime": 0.245
+      },
+      {
+        "fate_a": "Basophil",
+        "fate_b": "Monocyte",
+        "branch_cell_type": "Basophil",
+        "shared_prob": 0.128,
+        "branch_pseudotime": 0.245
+      },
+      {
+        "fate_a": "Megakaryocyte",
+        "fate_b": "Monocyte",
+        "branch_cell_type": "Megakaryocyte",
+        "shared_prob": 0.1186,
+        "branch_pseudotime": 0.147
+      },
+      {
+        "fate_a": "Megakaryocyte",
+        "fate_b": "Neutrophil",
+        "branch_cell_type": "Megakaryocyte",
+        "shared_prob": 0.1139,
+        "branch_pseudotime": 0.147
+      },
+      {
+        "fate_a": "Megakaryocyte",
+        "fate_b": "Erythroid",
+        "branch_cell_type": "Megakaryocyte",
+        "shared_prob": 0.0801,
+        "branch_pseudotime": 0.147
+      },
+      {
+        "fate_a": "Basophil",
+        "fate_b": "Erythroid",
+        "branch_cell_type": "Progenitor",
+        "shared_prob": 0.0754,
+        "branch_pseudotime": 0.154
+      },
+      {
+        "fate_a": "Erythroid",
+        "fate_b": "Monocyte",
+        "branch_cell_type": "Megakaryocyte",
+        "shared_prob": 0.0656,
+        "branch_pseudotime": 0.147
+      },
+      {
+        "fate_a": "Neutrophil",
+        "fate_b": "Erythroid",
+        "branch_cell_type": "Megakaryocyte",
+        "shared_prob": 0.0645,
+        "branch_pseudotime": 0.147
+      },
+      {
+        "fate_a": "Megakaryocyte",
+        "fate_b": "Basophil",
+        "branch_cell_type": "Progenitor",
+        "shared_prob": 0.0473,
+        "branch_pseudotime": 0.154
+      }
+    ],
+    "uncommitted_by_cell_type": {
+      "Megakaryocyte": 0.643,
+      "Progenitor": 0.843,
+      "Basophil": 0.616,
+      "Monocyte": 0.617,
+      "Dendritic cell": 0.0,
+      "Erythroid": 0.0,
+      "Granulocyte-monocyte progenitor": 0.173,
+      "Neutrophil": 0.0
+    }
+  },
+  "met:tf_activity": {
+    "method": "ulm",
+    "network": "CollecTRI (mouse)",
+    "n_tfs_scored": 424,
+    "n_tfs_in_network": 1165,
+    "top_tfs_by_cell_type": {
+      "Basophil": [
+        "Myc",
+        "Hmga2",
+        "Hoxa7",
+        "Myog",
+        "Tfap2c"
+      ],
+      "Dendritic cell": [
+        "Myog",
+        "Ciita",
+        "Apex1",
+        "Myc",
+        "Hoxa7"
+      ],
+      "Erythroid": [
+        "Myc",
+        "Mycn",
+        "Mycs",
+        "E2f4",
+        "Mtf1"
+      ],
+      "Granulocyte-monocyte progenitor": [
+        "Myc",
+        "Cebpe",
+        "Tbp",
+        "Atf6",
+        "Myb"
+      ],
+      "Megakaryocyte": [
+        "Myc",
+        "Myog",
+        "Apex1",
+        "Hsf1",
+        "E2f4"
+      ],
+      "Monocyte": [
+        "Myc",
+        "Tbp",
+        "Myog",
+        "Hmga2",
+        "Mycn"
+      ],
+      "Neutrophil": [
+        "Myc",
+        "Cebpe",
+        "Atf6",
+        "Tbp",
+        "Myb"
+      ],
+      "Progenitor": [
+        "Myc",
+        "Myog",
+        "Apex1",
+        "Mycn",
+        "Mycs"
+      ]
+    }
+  },
+  "met:tf_drivers": {
+    "fdr": 0.05,
+    "min_corr": 0.1,
+    "n_cells": 2730,
+    "n_tfs_tested": 424,
+    "n_significant_by_fate": {
+      "Dendritic cell": 199,
+      "Megakaryocyte": 117,
+      "Basophil": 200,
+      "Neutrophil": 209,
+      "Erythroid": 135,
+      "Monocyte": 199
+    },
+    "top_drivers_by_fate": {
+      "Dendritic cell": [
+        {
+          "tf": "Hoxa7",
+          "rho": 0.668,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Rarg",
+          "rho": 0.63,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Irf5",
+          "rho": 0.621,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Ets1",
+          "rho": 0.605,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Rfxank",
+          "rho": 0.602,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Rfx5",
+          "rho": 0.602,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Stat6",
+          "rho": 0.574,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Rorc",
+          "rho": 0.57,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Nfkb1",
+          "rho": 0.569,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Rela",
+          "rho": 0.56,
+          "fdr": 0.0
+        }
+      ],
+      "Megakaryocyte": [
+        {
+          "tf": "Zic1",
+          "rho": 0.468,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Fli1",
+          "rho": 0.44,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Rarg",
+          "rho": 0.412,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Rorc",
+          "rho": 0.403,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Tcf3",
+          "rho": 0.385,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Nr2c2",
+          "rho": 0.352,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Brca1",
+          "rho": 0.347,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Foxo3",
+          "rho": 0.346,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Klf8",
+          "rho": 0.33,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Foxm1",
+          "rho": 0.322,
+          "fdr": 0.0
+        }
+      ],
+      "Basophil": [
+        {
+          "tf": "Rarg",
+          "rho": 0.69,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Rorc",
+          "rho": 0.645,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Ets1",
+          "rho": 0.589,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Hoxa7",
+          "rho": 0.584,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Rfxank",
+          "rho": 0.567,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Rfx5",
+          "rho": 0.567,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Nfkb1",
+          "rho": 0.566,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Ctnnb1",
+          "rho": 0.539,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Nr2c2",
+          "rho": 0.537,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Stat6",
+          "rho": 0.529,
+          "fdr": 0.0
+        }
+      ],
+      "Neutrophil": [
+        {
+          "tf": "Cebpe",
+          "rho": 0.765,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Spi1",
+          "rho": 0.719,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Cebpg",
+          "rho": 0.715,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Atf6",
+          "rho": 0.653,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Cebpd",
+          "rho": 0.645,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Cebpa",
+          "rho": 0.641,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Pitx3",
+          "rho": 0.612,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Atf4",
+          "rho": 0.607,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Mta3",
+          "rho": 0.601,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Elf3",
+          "rho": 0.598,
+          "fdr": 0.0
+        }
+      ],
+      "Erythroid": [
+        {
+          "tf": "Hoxb7",
+          "rho": 0.676,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Zfp148",
+          "rho": 0.636,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Gata1",
+          "rho": 0.624,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Otx2",
+          "rho": 0.598,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Klf1",
+          "rho": 0.596,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Nfat5",
+          "rho": 0.579,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Id1",
+          "rho": 0.571,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Mtf1",
+          "rho": 0.567,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Klf15",
+          "rho": 0.562,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Zbtb4",
+          "rho": 0.555,
+          "fdr": 0.0
+        }
+      ],
+      "Monocyte": [
+        {
+          "tf": "Spi1",
+          "rho": 0.72,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Cebpe",
+          "rho": 0.655,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Cebpg",
+          "rho": 0.645,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Irf5",
+          "rho": 0.625,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Hmga2",
+          "rho": 0.616,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Elf3",
+          "rho": 0.609,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Hoxa7",
+          "rho": 0.609,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Cebpa",
+          "rho": 0.603,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Cebpd",
+          "rho": 0.58,
+          "fdr": 0.0
+        },
+        {
+          "tf": "Etv4",
+          "rho": 0.568,
+          "fdr": 0.0
+        }
+      ]
+    },
+    "fates_with_fewer_than_3_drivers": []
+  },
+  "met:grn_centrality": {
+    "n_tf_nodes": 41,
+    "n_target_nodes": 363,
+    "n_edges": 935,
+    "n_tf_tf_edges": 91,
+    "top_tfs_by_pagerank": [
+      {
+        "node": "Etv4",
+        "lineage": "Monocyte",
+        "pagerank": 0.0875
+      },
+      {
+        "node": "Nfkb1",
+        "lineage": "shared",
+        "pagerank": 0.074
+      },
+      {
+        "node": "Rela",
+        "lineage": "Dendritic cell",
+        "pagerank": 0.0697
+      },
+      {
+        "node": "Foxo3",
+        "lineage": "Megakaryocyte",
+        "pagerank": 0.0497
+      },
+      {
+        "node": "Klf15",
+        "lineage": "Erythroid",
+        "pagerank": 0.046
+      },
+      {
+        "node": "Cebpa",
+        "lineage": "shared",
+        "pagerank": 0.0453
+      },
+      {
+        "node": "Spi1",
+        "lineage": "shared",
+        "pagerank": 0.0409
+      },
+      {
+        "node": "Atf4",
+        "lineage": "Neutrophil",
+        "pagerank": 0.0398
+      },
+      {
+        "node": "Cebpe",
+        "lineage": "shared",
+        "pagerank": 0.0358
+      },
+      {
+        "node": "Id1",
+        "lineage": "Erythroid",
+        "pagerank": 0.0329
+      }
+    ],
+    "top_tfs_by_out_degree": [
+      {
+        "node": "Rela",
+        "lineage": "Dendritic cell",
+        "out_degree": 95
+      },
+      {
+        "node": "Spi1",
+        "lineage": "shared",
+        "out_degree": 94
+      },
+      {
+        "node": "Nfkb1",
+        "lineage": "shared",
+        "out_degree": 83
+      },
+      {
+        "node": "Ctnnb1",
+        "lineage": "Basophil",
+        "out_degree": 53
+      },
+      {
+        "node": "Gata1",
+        "lineage": "Erythroid",
+        "out_degree": 52
+      },
+      {
+        "node": "Foxo3",
+        "lineage": "Megakaryocyte",
+        "out_degree": 49
+      },
+      {
+        "node": "Ets1",
+        "lineage": "shared",
+        "out_degree": 48
+      },
+      {
+        "node": "Cebpa",
+        "lineage": "shared",
+        "out_degree": 48
+      },
+      {
+        "node": "Cebpg",
+        "lineage": "shared",
+        "out_degree": 37
+      },
+      {
+        "node": "Fli1",
+        "lineage": "Megakaryocyte",
+        "out_degree": 34
+      }
+    ],
+    "top_tfs_by_betweenness": [
+      {
+        "node": "Cebpa",
+        "lineage": "shared",
+        "betweenness": 0.0217
+      },
+      {
+        "node": "Nfkb1",
+        "lineage": "shared",
+        "betweenness": 0.0123
+      },
+      {
+        "node": "Gata1",
+        "lineage": "Erythroid",
+        "betweenness": 0.0113
+      },
+      {
+        "node": "Spi1",
+        "lineage": "shared",
+        "betweenness": 0.0109
+      },
+      {
+        "node": "Ctnnb1",
+        "lineage": "Basophil",
+        "betweenness": 0.01
+      }
+    ]
+  }
+}

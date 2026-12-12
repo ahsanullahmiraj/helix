@@ -1,0 +1,125 @@
+{"event": "literature_pair", "fate": "Delta", "tf": "Atoh8", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Delta", "tf": "Tead2", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Delta", "tf": "Tgif2", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Delta", "tf": "Tgif1", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Epsilon", "tf": "Tead2", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Epsilon", "tf": "Atoh8", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Epsilon", "tf": "Tcf3", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Epsilon", "tf": "Tgif2", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Epsilon", "tf": "Nfix", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Alpha", "tf": "Mbnl2", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.08, "prompt_tokens": 1073, "cache_hit_tokens": 896, "completion_tokens": 67, "cost_usd": 0.000139}
+{"event": "literature_pair", "fate": "Alpha", "tf": "Pou6f2", "n_hits": 1, "pmids_shown": "36411701", "label": "no_evidence", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.54, "prompt_tokens": 789, "cache_hit_tokens": 256, "completion_tokens": 145, "cost_usd": 0.000335}
+{"event": "literature_pair", "fate": "Alpha", "tf": "Onecut1", "n_hits": 1, "pmids_shown": "24120394", "label": "mentioned", "pmid": "24120394"}
+{"event": "literature_pair", "fate": "Alpha", "tf": "Ehf", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.773, "prompt_tokens": 880, "cache_hit_tokens": 256, "completion_tokens": 165, "cost_usd": 0.000387}
+{"event": "literature_pair", "fate": "Alpha", "tf": "Bcl11a", "n_hits": 1, "pmids_shown": "23557703", "label": "mentioned", "pmid": "23557703"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.315, "prompt_tokens": 2093, "cache_hit_tokens": 1920, "completion_tokens": 130, "cost_usd": 0.000219}
+{"event": "literature_pair", "fate": "Beta", "tf": "Nkx6-1", "n_hits": 304, "pmids_shown": "34349281;38243869;39379383;38307325;39911402", "label": "supports", "pmid": "39379383"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.211, "prompt_tokens": 855, "cache_hit_tokens": 256, "completion_tokens": 71, "cost_usd": 0.000266}
+{"event": "literature_pair", "fate": "Beta", "tf": "Satb1", "n_hits": 1, "pmids_shown": "41689153", "label": "no_evidence", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.16, "prompt_tokens": 2210, "cache_hit_tokens": 2048, "completion_tokens": 144, "cost_usd": 0.000234}
+{"event": "literature_pair", "fate": "Beta", "tf": "Mlxipl", "n_hits": 22, "pmids_shown": "33092516;35240955;35835313;34352411;40025013", "label": "contradicts", "pmid": "40025013"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.32, "prompt_tokens": 2101, "cache_hit_tokens": 1920, "completion_tokens": 126, "cost_usd": 0.000217}
+{"event": "literature_pair", "fate": "Dendritic cell", "tf": "Etv6", "n_hits": 6, "pmids_shown": "36543959;39337492;38861243;30087163;34072771", "label": "supports", "pmid": "30087163"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.016, "prompt_tokens": 2074, "cache_hit_tokens": 1920, "completion_tokens": 157, "cost_usd": 0.000246}
+{"event": "literature_pair", "fate": "Dendritic cell", "tf": "Irf8", "n_hits": 217, "pmids_shown": "29313948;37418548;38829740;30530727;39271259", "label": "supports", "pmid": "39271259"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.259, "prompt_tokens": 2441, "cache_hit_tokens": 2304, "completion_tokens": 109, "cost_usd": 0.000186}
+{"event": "literature_pair", "fate": "Dendritic cell", "tf": "Pou2f2", "n_hits": 7, "pmids_shown": "39758028;36239684;40631795;17242186;11385283", "label": "contradicts", "pmid": "11385283"}
+{"event": "literature_pair", "fate": "Dendritic cell", "tf": "Arid5a", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 0.997, "prompt_tokens": 2493, "cache_hit_tokens": 2304, "completion_tokens": 78, "cost_usd": 0.000164}
+{"event": "literature_pair", "fate": "Dendritic cell", "tf": "Foxp1", "n_hits": 8, "pmids_shown": "38217005;39432400;38608123;31077741;36426967", "label": "supports", "pmid": "31077741"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.625, "prompt_tokens": 2007, "cache_hit_tokens": 1792, "completion_tokens": 193, "cost_usd": 0.000307}
+{"event": "literature_pair", "fate": "Megakaryocyte", "tf": "Gata2", "n_hits": 136, "pmids_shown": "27235756;39358289;35172146;35286385;38518015", "label": "mentioned", "pmid": "27235756"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.445, "prompt_tokens": 2556, "cache_hit_tokens": 2304, "completion_tokens": 155, "cost_usd": 0.000275}
+{"event": "literature_pair", "fate": "Megakaryocyte", "tf": "Nfe2", "n_hits": 116, "pmids_shown": "16102038;25480637;41388056;40866546;35569185", "label": "supports", "pmid": "25480637"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 0.884, "prompt_tokens": 2806, "cache_hit_tokens": 256, "completion_tokens": 95, "cost_usd": 0.000881}
+{"event": "literature_pair", "fate": "Megakaryocyte", "tf": "Runx1", "n_hits": 163, "pmids_shown": "37090609;40829168;37595278;25480637;39102635", "label": "supports", "pmid": "39102635"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.302, "prompt_tokens": 2397, "cache_hit_tokens": 2176, "completion_tokens": 127, "cost_usd": 0.000232}
+{"event": "literature_pair", "fate": "Megakaryocyte", "tf": "Myb", "n_hits": 56, "pmids_shown": "21668739;37830625;25480637;27268089;10037024", "label": "supports", "pmid": "21668739"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.407, "prompt_tokens": 1481, "cache_hit_tokens": 1280, "completion_tokens": 131, "cost_usd": 0.000225}
+{"event": "literature_pair", "fate": "Megakaryocyte", "tf": "Cux1", "n_hits": 3, "pmids_shown": "41262049;33929502;41637188", "label": "supports", "pmid": "41637188"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.091, "prompt_tokens": 2051, "cache_hit_tokens": 1917, "completion_tokens": 110, "cost_usd": 0.000184}
+{"event": "literature_pair", "fate": "Basophil", "tf": "Gata2", "n_hits": 65, "pmids_shown": "38422019;37976160;26972050;40205370;36552787", "label": "supports", "pmid": "26972050"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.411, "prompt_tokens": 1850, "cache_hit_tokens": 1664, "completion_tokens": 162, "cost_usd": 0.00026}
+{"event": "llm_invalid_output", "node": "literature", "attempt": 0, "error": "the quote does not name the TF (Runx1, AML1, CBF-alpha-2, Cbfa2, Pebp2a2)"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.289, "prompt_tokens": 2059, "cache_hit_tokens": 1920, "completion_tokens": 157, "cost_usd": 0.000242}
+{"event": "literature_pair", "fate": "Basophil", "tf": "Runx1", "n_hits": 26, "pmids_shown": "35563085;26637707;27694501;40991849", "label": "mentioned", "pmid": "40991849"}
+{"event": "literature_pair", "fate": "Basophil", "tf": "Cux1", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.304, "prompt_tokens": 2329, "cache_hit_tokens": 2176, "completion_tokens": 129, "cost_usd": 0.000214}
+{"event": "literature_pair", "fate": "Basophil", "tf": "Nfe2", "n_hits": 9, "pmids_shown": "38501838;40801998;32906636;8645254;28375155", "label": "mentioned", "pmid": "8645254"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.382, "prompt_tokens": 1727, "cache_hit_tokens": 256, "completion_tokens": 143, "cost_usd": 0.000614}
+{"event": "literature_pair", "fate": "Basophil", "tf": "Etv6", "n_hits": 3, "pmids_shown": "23958953;28386107;42570659", "label": "mentioned", "pmid": "42570659"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.084, "prompt_tokens": 2246, "cache_hit_tokens": 2048, "completion_tokens": 107, "cost_usd": 0.0002}
+{"event": "literature_pair", "fate": "Neutrophil", "tf": "Xbp1", "n_hits": 11, "pmids_shown": "36252035;33227812;40964256;26147683;28524086", "label": "contradicts", "pmid": "26147683"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.066, "prompt_tokens": 1781, "cache_hit_tokens": 256, "completion_tokens": 146, "cost_usd": 0.000634}
+{"event": "literature_pair", "fate": "Neutrophil", "tf": "Nfic", "n_hits": 2, "pmids_shown": "41225641;35719192", "label": "mentioned", "pmid": "41225641"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.009, "prompt_tokens": 2001, "cache_hit_tokens": 1792, "completion_tokens": 102, "cost_usd": 0.000196}
+{"event": "literature_pair", "fate": "Erythroid", "tf": "Zfpm1", "n_hits": 74, "pmids_shown": "20065294;39017848;36868189;12032775;11714753", "label": "supports", "pmid": "20065294"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.317, "prompt_tokens": 2291, "cache_hit_tokens": 256, "completion_tokens": 140, "cost_usd": 0.00078}
+{"event": "literature_pair", "fate": "Erythroid", "tf": "Gfi1b", "n_hits": 68, "pmids_shown": "23927492;24395799;40886238;33475071;33993920", "label": "supports", "pmid": "23927492"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.337, "prompt_tokens": 2018, "cache_hit_tokens": 1792, "completion_tokens": 145, "cost_usd": 0.000253}
+{"event": "llm_invalid_output", "node": "literature", "attempt": 0, "error": "the quote does not name the TF (Nfia, NF1-A, NF1A)"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.318, "prompt_tokens": 2198, "cache_hit_tokens": 2048, "completion_tokens": 129, "cost_usd": 0.000212}
+{"event": "llm_invalid_output", "node": "literature", "attempt": 1, "error": "the quote does not name the TF (Nfia, NF1-A, NF1A)"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.412, "prompt_tokens": 2362, "cache_hit_tokens": 2176, "completion_tokens": 131, "cost_usd": 0.000226}
+{"event": "llm_invalid_output", "node": "literature", "attempt": 2, "error": "the quote does not name the TF (Nfia, NF1-A, NF1A)"}
+{"event": "literature_pair", "fate": "Erythroid", "tf": "Nfia", "n_hits": 7, "pmids_shown": "36735909;38243303;22327224;19542302;20428206", "label": "unverified", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.296, "prompt_tokens": 2294, "cache_hit_tokens": 256, "completion_tokens": 181, "cost_usd": 0.00083}
+{"event": "literature_pair", "fate": "Monocyte", "tf": "Pou2f2", "n_hits": 18, "pmids_shown": "35669193;11385283;40631795;36239684;17242186", "label": "mentioned", "pmid": "11385283"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.5, "prompt_tokens": 2698, "cache_hit_tokens": 256, "completion_tokens": 91, "cost_usd": 0.000843}
+{"event": "literature_pair", "fate": "Monocyte", "tf": "Xbp1", "n_hits": 65, "pmids_shown": "34589395;31286804;35292349;38537720;35982235", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Delta", "tf": "Nfya", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 0.938, "prompt_tokens": 802, "cache_hit_tokens": 256, "completion_tokens": 96, "cost_usd": 0.000281}
+{"event": "literature_pair", "fate": "Delta", "tf": "Sox9", "n_hits": 1, "pmids_shown": "32715990", "label": "mentioned", "pmid": "32715990"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.229, "prompt_tokens": 815, "cache_hit_tokens": 256, "completion_tokens": 68, "cost_usd": 0.000251}
+{"event": "literature_pair", "fate": "Delta", "tf": "Rest", "n_hits": 1, "pmids_shown": "36266190", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Delta", "tf": "Nfatc4", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 0.891, "prompt_tokens": 851, "cache_hit_tokens": 256, "completion_tokens": 98, "cost_usd": 0.000298}
+{"event": "literature_pair", "fate": "Delta", "tf": "Hmga2", "n_hits": 1, "pmids_shown": "32296396", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Epsilon", "tf": "Nfatc4", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Epsilon", "tf": "Klf13", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Epsilon", "tf": "Sox10", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Epsilon", "tf": "Tcf7l1", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.191, "prompt_tokens": 2375, "cache_hit_tokens": 256, "completion_tokens": 149, "cost_usd": 0.000816}
+{"event": "literature_pair", "fate": "Alpha", "tf": "Stat1", "n_hits": 4, "pmids_shown": "38326874;10506184;26061776;31900242", "label": "mentioned", "pmid": "26061776"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 0.975, "prompt_tokens": 1620, "cache_hit_tokens": 256, "completion_tokens": 135, "cost_usd": 0.000573}
+{"event": "literature_pair", "fate": "Alpha", "tf": "Hes1", "n_hits": 3, "pmids_shown": "18394599;36411701;15331541", "label": "mentioned", "pmid": "18394599"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.552, "prompt_tokens": 1959, "cache_hit_tokens": 256, "completion_tokens": 141, "cost_usd": 0.000682}
+{"event": "literature_pair", "fate": "Alpha", "tf": "Rest", "n_hits": 5, "pmids_shown": "28286748;21060970;26156633;19605766;8999882", "label": "contradicts", "pmid": "26156633"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.939, "prompt_tokens": 1633, "cache_hit_tokens": 256, "completion_tokens": 172, "cost_usd": 0.000621}
+{"event": "literature_pair", "fate": "Beta", "tf": "Lhx1", "n_hits": 3, "pmids_shown": "38942030;10491256;30620636", "label": "mentioned", "pmid": "30620636"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.257, "prompt_tokens": 810, "cache_hit_tokens": 256, "completion_tokens": 94, "cost_usd": 0.000281}
+{"event": "literature_pair", "fate": "Beta", "tf": "Klf9", "n_hits": 1, "pmids_shown": "36846594", "label": "mentioned", "pmid": "36846594"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.638, "prompt_tokens": 1549, "cache_hit_tokens": 256, "completion_tokens": 153, "cost_usd": 0.000573}
+{"event": "literature_pair", "fate": "Dendritic cell", "tf": "Sox4", "n_hits": 3, "pmids_shown": "36880313;33997687;28270494", "label": "mentioned", "pmid": "33997687"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.176, "prompt_tokens": 2135, "cache_hit_tokens": 256, "completion_tokens": 153, "cost_usd": 0.000749}
+{"event": "literature_pair", "fate": "Dendritic cell", "tf": "Irf1", "n_hits": 40, "pmids_shown": "34244313;36997038;37191947;40962074;31840109", "label": "supports", "pmid": "34244313"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.173, "prompt_tokens": 1673, "cache_hit_tokens": 256, "completion_tokens": 120, "cost_usd": 0.000571}
+{"event": "literature_pair", "fate": "Dendritic cell", "tf": "Rara", "n_hits": 3, "pmids_shown": "32622265;34365653;19712453", "label": "supports", "pmid": "32622265"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.641, "prompt_tokens": 2482, "cache_hit_tokens": 256, "completion_tokens": 138, "cost_usd": 0.000835}
+{"event": "literature_pair", "fate": "Megakaryocyte", "tf": "Pbx1", "n_hits": 8, "pmids_shown": "34462261;33537535;16219351;11468159;35328612", "label": "supports", "pmid": "33537535"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.38, "prompt_tokens": 878, "cache_hit_tokens": 256, "completion_tokens": 96, "cost_usd": 0.000303}
+{"event": "literature_pair", "fate": "Megakaryocyte", "tf": "Klf3", "n_hits": 1, "pmids_shown": "41892358", "label": "no_evidence", "pmid": ""}
+{"event": "literature_pair", "fate": "Megakaryocyte", "tf": "Foxn3", "n_hits": 0, "pmids_shown": "", "label": "no_evidence", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.14, "prompt_tokens": 1004, "cache_hit_tokens": 256, "completion_tokens": 142, "cost_usd": 0.000396}
+{"event": "literature_pair", "fate": "Basophil", "tf": "Sox4", "n_hits": 1, "pmids_shown": "40683486", "label": "mentioned", "pmid": "40683486"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.358, "prompt_tokens": 2650, "cache_hit_tokens": 256, "completion_tokens": 140, "cost_usd": 0.000888}
+{"event": "literature_pair", "fate": "Basophil", "tf": "Irf1", "n_hits": 5, "pmids_shown": "36815217;15161652;27379865;35371000;12561382", "label": "no_evidence", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.257, "prompt_tokens": 1893, "cache_hit_tokens": 256, "completion_tokens": 76, "cost_usd": 0.000584}
+{"event": "literature_pair", "fate": "Neutrophil", "tf": "Arid3a", "n_hits": 77, "pmids_shown": "21722806;39363423;32380052;38302650", "label": "no_evidence", "pmid": ""}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 0.978, "prompt_tokens": 2444, "cache_hit_tokens": 256, "completion_tokens": 121, "cost_usd": 0.000803}
+{"event": "literature_pair", "fate": "Neutrophil", "tf": "Irf8", "n_hits": 99, "pmids_shown": "28224211;35842445;37600656;27379866;14630819", "label": "supports", "pmid": "28224211"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 0.883, "prompt_tokens": 1870, "cache_hit_tokens": 256, "completion_tokens": 101, "cost_usd": 0.000607}
+{"event": "llm_invalid_output", "node": "literature", "attempt": 0, "error": "the quote does not name the TF (E2f4)"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.132, "prompt_tokens": 1999, "cache_hit_tokens": 1792, "completion_tokens": 105, "cost_usd": 0.000199}
+{"event": "literature_pair", "fate": "Erythroid", "tf": "E2f4", "n_hits": 10, "pmids_shown": "37929634;25220178;10983976;17600109;19457859", "label": "supports", "pmid": "10983976"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.11, "prompt_tokens": 1939, "cache_hit_tokens": 256, "completion_tokens": 151, "cost_usd": 0.000688}
+{"event": "literature_pair", "fate": "Erythroid", "tf": "Tcf3", "n_hits": 95, "pmids_shown": "36758212;39017847;33162506;8608018;19011221", "label": "mentioned", "pmid": "19011221"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.869, "prompt_tokens": 2033, "cache_hit_tokens": 256, "completion_tokens": 190, "cost_usd": 0.000763}
+{"event": "literature_pair", "fate": "Monocyte", "tf": "Klf4", "n_hits": 169, "pmids_shown": "29313948;32296030;37615937;37153549;34949832", "label": "mentioned", "pmid": "34949832"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.13, "prompt_tokens": 2233, "cache_hit_tokens": 256, "completion_tokens": 120, "cost_usd": 0.000739}
+{"event": "literature_pair", "fate": "Monocyte", "tf": "Etv6", "n_hits": 14, "pmids_shown": "36543959;39392758;39337492;41524472;34072771", "label": "supports", "pmid": "36543959"}
+{"event": "llm_call", "node": "literature", "mode": "json", "model": "deepseek-flash", "latency_s": 1.182, "prompt_tokens": 1811, "cache_hit_tokens": 256, "completion_tokens": 86, "cost_usd": 0.000571}
+{"event": "literature_pair", "fate": "Monocyte", "tf": "Arid3a", "n_hits": 171, "pmids_shown": "21722806;35734183;39120495;22442384", "label": "no_evidence", "pmid": ""}

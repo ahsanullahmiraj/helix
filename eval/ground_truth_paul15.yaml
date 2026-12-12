@@ -1,0 +1,50 @@
+# Ground truth for scoring only. The agent never reads this file.
+# References: full citations are in the project report (docs/report/). Keys used here, with
+# DOIs verified via Crossref on 2026-11-12:
+#   hock2003: https://doi.org/10.1016/S1074-7613%2802%2900501-0  Hock H. et al. (2003)
+#   kurotaki2013: https://doi.org/10.1182/blood-2012-06-437863  Kurotaki D. et al. (2013)
+#   nuez1995: https://doi.org/10.1038/375316a0  Nuez B. et al. (1995)
+#   paul2015: https://doi.org/10.1016/j.cell.2015.11.013  Paul F. et al. (2015)
+#   pevny1991: https://doi.org/10.1038/349257a0  Pevny L. et al. (1991)
+#   scott1994: https://doi.org/10.1126/science.8079170  Scott E.W. et al. (1994)
+#   yamanaka1997: https://doi.org/10.1073/pnas.94.24.13187  Yamanaka R. et al. (1997)
+#   zhang1997cebpa: https://doi.org/10.1073/pnas.94.2.569  Zhang D.E. et al. (1997)
+dataset: paul15
+source: paul2015
+raw_file: data/raw/paul15.h5ad
+label_column: paul15_clusters   # .obs column in the raw file, joined by cell id
+
+# Progenitors (MEP, GMP) split into erythroid/megakaryocyte and myeloid branches.
+# Intra-erythroid cluster order is not scored.
+lineage_order:
+  - [7MEP, 9GMP, 10GMP]
+  - [1Ery, 2Ery, 3Ery, 4Ery, 5Ery, 6Ery, 8Mk, 11DC, 12Baso, 13Baso, 14Mo, 15Mo, 16Neu, 17Neu, 18Eos]
+progenitor_labels: [7MEP, 9GMP, 10GMP]
+terminal_states: [Erythroid, Monocyte, Neutrophil]       # major fates, scored
+terminal_states_optional: [Megakaryocyte, Basophil, Dendritic cell]   # rare, not penalised
+
+label_map:
+  Progenitor: [7MEP]
+  Granulocyte-monocyte progenitor: [9GMP, 10GMP]
+  Erythroid: [1Ery, 2Ery, 3Ery, 4Ery, 5Ery, 6Ery]
+  Megakaryocyte: [8Mk]
+  Basophil: [12Baso, 13Baso]
+  Monocyte: [14Mo, 15Mo]
+  Neutrophil: [16Neu, 17Neu]
+  Dendritic cell: [11DC]
+  # 18Eos and 19Lymph have no knowledge/ type; they count as unmatched.
+
+drivers:
+  Erythroid:
+    - {tf: Gata1, ref: pevny1991, evidence: "targeted mutation blocks erythroid differentiation"}
+    - {tf: Klf1, ref: nuez1995, evidence: "EKLF inactivation: defective fetal erythropoiesis"}
+  Monocyte:
+    - {tf: Irf8, ref: kurotaki2013, evidence: "IRF8-KLF4 cascade essential for monocytes"}
+    - {tf: Spi1, ref: scott1994, evidence: "PU.1 required for myeloid lineages"}
+  Neutrophil:
+    - {tf: Cebpa, ref: zhang1997cebpa, evidence: "knockout lacks neutrophils"}
+    - {tf: Gfi1, ref: hock2003, evidence: "intrinsic requirement for neutrophil differentiation"}
+    - {tf: Cebpe, ref: yamanaka1997, evidence: "knockout: impaired granulopoiesis"}
+    - {tf: Spi1, ref: scott1994, evidence: "PU.1 required for myeloid lineages"}
+# Note: Spi1 is not among the 3,451 genes in the dataset; its activity can still be
+# inferred from its targets.

@@ -1,0 +1,9 @@
+# Experiment matrix for scripts/04_run_experiments.py.
+# Faults are defined in src/grn_agent/faults.py and forced on the first execution only.
+datasets: [pancreas, paul15]
+scenarios: [clean, wrong_root, bad_resolution, harsh_qc]
+conditions:
+  C1: {repeats: 1}   # fixed pipeline: default parameters, no LLM, no checks (deterministic)
+  C2: {repeats: 3}   # one-shot LLM: planner sets parameters once; checks recorded, never acted on
+  C3: {repeats: 3}   # full agent: planner, executor, evaluator loop
+driver_recall_k: [10, 25]

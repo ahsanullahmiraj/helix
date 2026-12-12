@@ -1,0 +1,28 @@
+dataset,source_run,fate_a,fate_b,orig_branch_cell_type,rev_branch_cell_type,orig_shared_prob,rev_shared_prob
+pancreas,20261112-194307_pancreas_exp_C3_clean_r1,Epsilon,Alpha,Epsilon,Alpha,0.099,0.3693
+pancreas,20261112-194307_pancreas_exp_C3_clean_r1,Delta,Alpha,Delta,Delta,0.0107,0.05
+pancreas,20261112-194307_pancreas_exp_C3_clean_r1,Delta,Epsilon,Epsilon,Delta,0.0046,0.1182
+pancreas,20261112-201025_pancreas_exp_C3_clean_r2,Epsilon,Alpha,Epsilon,Alpha,0.099,0.3693
+pancreas,20261112-201025_pancreas_exp_C3_clean_r2,Delta,Alpha,Delta,Delta,0.0107,0.05
+pancreas,20261112-201025_pancreas_exp_C3_clean_r2,Delta,Epsilon,Epsilon,Delta,0.0046,0.1182
+pancreas,20261112-203325_pancreas_exp_C3_clean_r3,Epsilon,Alpha,Epsilon,Alpha,0.099,0.3693
+pancreas,20261112-203325_pancreas_exp_C3_clean_r3,Delta,Alpha,Delta,Delta,0.0107,0.05
+pancreas,20261112-203325_pancreas_exp_C3_clean_r3,Delta,Epsilon,Epsilon,Delta,0.0046,0.1182
+paul15,20261112-195911_paul15_exp_C3_clean_r1,Neutrophil,Monocyte,Monocyte,Granulocyte-monocyte progenitor,0.368,0.106
+paul15,20261112-195911_paul15_exp_C3_clean_r1,Megakaryocyte,Monocyte,Megakaryocyte,Monocyte,0.1186,0.225
+paul15,20261112-195911_paul15_exp_C3_clean_r1,Megakaryocyte,Basophil,Progenitor,Granulocyte-monocyte progenitor,0.0473,0.2954
+paul15,20261112-195911_paul15_exp_C3_clean_r1,Dendritic cell,Basophil,Progenitor,Dendritic cell,0.0372,0.0458
+paul15,20261112-195911_paul15_exp_C3_clean_r1,Dendritic cell,Megakaryocyte,Progenitor,Dendritic cell,0.0299,0.1239
+paul15,20261112-202302_paul15_exp_C3_clean_r2,Neutrophil,Monocyte,Monocyte,Granulocyte-monocyte progenitor,0.3876,0.0897
+paul15,20261112-202302_paul15_exp_C3_clean_r2,Basophil,Monocyte,Basophil,Monocyte,0.0963,0.1883
+paul15,20261112-202302_paul15_exp_C3_clean_r2,Megakaryocyte,Monocyte,Megakaryocyte,Monocyte,0.0597,0.1972
+paul15,20261112-202302_paul15_exp_C3_clean_r2,Megakaryocyte,Basophil,Megakaryocyte,Progenitor,0.0231,0.3979
+paul15,20261112-202302_paul15_exp_C3_clean_r2,Dendritic cell,Basophil,Progenitor,Dendritic cell,0.0173,0.0782
+paul15,20261112-204623_paul15_exp_C3_clean_r3,Neutrophil,Monocyte,Monocyte,Granulocyte-monocyte progenitor,0.3447,0.1427
+paul15,20261112-204623_paul15_exp_C3_clean_r3,Erythroid,Monocyte,Progenitor,Erythroid,0.0579,0.1169
+paul15,20261112-204623_paul15_exp_C3_clean_r3,Neutrophil,Basophil,Progenitor,Neutrophil,0.0447,0.1841
+paul15,20261112-204623_paul15_exp_C3_clean_r3,Basophil,Monocyte,Progenitor,Monocyte,0.0419,0.3419
+paul15,20261112-204623_paul15_exp_C3_clean_r3,Dendritic cell,Erythroid,Dendritic cell,Erythroid,0.0325,0.0169
+paul15,20261112-204623_paul15_exp_C3_clean_r3,Dendritic cell,Basophil,Progenitor,Dendritic cell,0.0247,0.1055
+paul15,20261112-204623_paul15_exp_C3_clean_r3,Dendritic cell,Neutrophil,Progenitor,Progenitor,0.0176,0.0279
+paul15,20261112-204623_paul15_exp_C3_clean_r3,Dendritic cell,Monocyte,Progenitor,Dendritic cell,0.0169,0.0601

@@ -1,0 +1,194 @@
+{
+  "run_id": "20261112-195911_paul15_exp_C3_clean_r1",
+  "dataset": "paul15",
+  "seed": 0,
+  "python": "3.11.18",
+  "packages": {
+    "scanpy": "1.11.5",
+    "anndata": "0.12.19",
+    "scvelo": "0.3.4",
+    "cellrank": "2.0.7",
+    "decoupler": "2.2.0",
+    "networkx": "3.6.1",
+    "numpy": "1.26.4"
+  },
+  "steps": [
+    {
+      "tool": "load_dataset",
+      "params": {
+        "dataset": "paul15",
+        "max_cells": 20000
+      },
+      "seconds": 0.21
+    },
+    {
+      "tool": "qc_filter",
+      "params": {
+        "min_genes": 200,
+        "max_genes": null,
+        "min_counts": 0,
+        "max_pct_mt": 20.0,
+        "min_cells": 3
+      },
+      "seconds": 0.4
+    },
+    {
+      "tool": "normalize_hvg",
+      "params": {
+        "n_top_genes": 2000,
+        "target_sum": 10000.0
+      },
+      "seconds": 0.09
+    },
+    {
+      "tool": "embed",
+      "params": {
+        "n_pcs": 30,
+        "n_neighbors": 30
+      },
+      "seconds": 7.93
+    },
+    {
+      "tool": "cluster_leiden",
+      "params": {
+        "resolution": 1.0
+      },
+      "seconds": 0.38
+    },
+    {
+      "tool": "annotate_markers",
+      "params": {},
+      "seconds": 0.55
+    },
+    {
+      "tool": "cluster_leiden",
+      "params": {
+        "resolution": 1.8
+      },
+      "seconds": 0.42
+    },
+    {
+      "tool": "annotate_markers",
+      "params": {},
+      "seconds": 0.55
+    },
+    {
+      "tool": "cluster_leiden",
+      "params": {
+        "resolution": 2.6
+      },
+      "seconds": 0.65
+    },
+    {
+      "tool": "annotate_markers",
+      "params": {},
+      "seconds": 0.59
+    },
+    {
+      "tool": "compute_pseudotime",
+      "params": {
+        "method": "dpt",
+        "root": "Progenitor",
+        "n_dcs": 10
+      },
+      "seconds": 0.17
+    },
+    {
+      "tool": "compute_fates",
+      "params": {
+        "kernel": "pseudotime",
+        "n_macrostates": 10,
+        "terminal_states": null,
+        "connectivity_weight": 0.2,
+        "stability_threshold": 0.96
+      },
+      "seconds": 13.13
+    },
+    {
+      "tool": "compute_fates",
+      "params": {
+        "kernel": "pseudotime",
+        "n_macrostates": 16,
+        "terminal_states": null,
+        "connectivity_weight": 0.2,
+        "stability_threshold": 0.96
+      },
+      "seconds": 18.1
+    },
+    {
+      "tool": "compute_fates",
+      "params": {
+        "kernel": "pseudotime",
+        "n_macrostates": 16,
+        "terminal_states": [
+          "Erythroid",
+          "Megakaryocyte",
+          "Basophil",
+          "Monocyte",
+          "Neutrophil",
+          "Dendritic cell"
+        ],
+        "connectivity_weight": 0.2,
+        "stability_threshold": 0.96
+      },
+      "seconds": 18.34
+    },
+    {
+      "tool": "find_branch_points",
+      "params": {
+        "commit_threshold": 0.6
+      },
+      "seconds": 0.12
+    },
+    {
+      "tool": "tf_activity",
+      "params": {
+        "method": "ulm",
+        "tmin": 5
+      },
+      "seconds": 1.12
+    },
+    {
+      "tool": "tf_drivers",
+      "params": {
+        "fdr": 0.05,
+        "top_k": 10,
+        "min_corr": 0.1
+      },
+      "seconds": 0.58
+    },
+    {
+      "tool": "grn_centrality",
+      "params": {
+        "top_k_per_fate": 10,
+        "targets": "hvg",
+        "min_edge_weight": 0.0
+      },
+      "seconds": 0.46
+    }
+  ],
+  "n_artifacts": 50,
+  "condition": "C3_agent",
+  "agent_version": "61bda74b78",
+  "label": "exp_C3_clean_r1",
+  "goal": "Find where cell lineages branch in this differentiation dataset, which transcription factors drive each branch, and the evidence behind each claim.",
+  "fault": null,
+  "model": "deepseek-flash",
+  "temperature": 0.0,
+  "limits": {
+    "per_step": 3,
+    "per_run": 8
+  },
+  "status": "completed",
+  "error": null,
+  "total_retries": 4,
+  "weak_steps": [],
+  "llm": {
+    "calls": 23,
+    "prompt_tokens": 65197,
+    "completion_tokens": 3986,
+    "cost_usd": 0.019601
+  },
+  "started": "2026-11-12T19:59:11",
+  "seconds_total": 99.9
+}

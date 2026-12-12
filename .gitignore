@@ -1,0 +1,31 @@
+# Secrets
+.env
+
+# Large or generated data
+data/*
+!data/.gitkeep
+runs/*
+!runs/.gitkeep
+runs_rerun/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Tool caches written by scanpy / scvelo / gradio
+cache/
+/figures/
+.gradio/
+flagged/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

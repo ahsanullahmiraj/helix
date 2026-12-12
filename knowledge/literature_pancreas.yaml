@@ -1,0 +1,14 @@
+# Agent-visible search terms for the literature check (extra E2), pancreas dataset.
+# For each cell type: words that name it in titles and abstracts. `context` restricts
+# every search to papers about development or cell identity.
+# This file holds no labels and no driver-TF lists.
+dataset: pancreas
+context: [differentiation, development, specification, fate, lineage, identity, maturation]
+cell_types:
+  Ductal: ["ductal cell", "ductal cells", "duct cell", "duct cells"]
+  Endocrine progenitor: ["endocrine progenitor", "endocrine progenitors"]
+  Pre-endocrine: ["pre-endocrine", "endocrine precursor", "endocrine precursors"]
+  Alpha: ["alpha cell", "alpha cells", "alpha-cell", "alpha-cells", "glucagon-producing"]
+  Beta: ["beta cell", "beta cells", "beta-cell", "beta-cells", "insulin-producing"]
+  Delta: ["delta cell", "delta cells", "delta-cell", "delta-cells", "somatostatin-producing"]
+  Epsilon: ["epsilon cell", "epsilon cells", "epsilon-cell", "epsilon-cells", "ghrelin-producing"]

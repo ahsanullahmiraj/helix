@@ -1,0 +1,30 @@
+# Agent-visible prior knowledge for the pancreas dataset (mouse E15.5 endocrinogenesis).
+# General marker genes a biologist would use to recognise each population.
+# Hormone genes define the terminal endocrine types; Sox9/Krt19/Spp1 are standard
+# ductal markers; Neurog3 marks endocrine progenitors; Fev marks the pre-endocrine stage.
+# Roles: progenitor (start of differentiation), intermediate, terminal (end states).
+# This file holds no labels and no driver-TF lists.
+dataset: pancreas
+organism: mouse
+cell_types:
+  Ductal:
+    role: progenitor
+    markers: [Sox9, Krt19, Spp1]
+  Endocrine progenitor:
+    role: intermediate
+    markers: [Neurog3]
+  Pre-endocrine:
+    role: intermediate
+    markers: [Fev, Chgb]
+  Alpha:
+    role: terminal
+    markers: [Gcg, Irx2]
+  Beta:
+    role: terminal
+    markers: [Ins1, Ins2, Iapp]
+  Delta:
+    role: terminal
+    markers: [Sst]
+  Epsilon:
+    role: terminal
+    markers: [Ghrl]

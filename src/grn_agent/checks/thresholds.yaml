@@ -1,0 +1,44 @@
+# Evaluator thresholds, keyed by step (tool name). All checks are computable without
+# ground truth: they use tool metrics, the marker knowledge file (cell-type roles) and
+# the planner's own expectations. Bounds are deliberately generous: they catch broken
+# results, they are not tuned to a dataset.
+#
+# on_fail: "diagnose" (default) asks the LLM evaluator for a fix;
+#          "weak" flags the result as weak and continues without retrying.
+
+qc_filter:
+  min_frac_cells_kept: 0.6        # losing more than 40% of cells is suspicious
+  max_frac_cells_kept: 1.0
+  # any marker-defined population with >= 5 cells before QC must keep >= 1 cell
+  forbid_lost_populations: true
+
+cluster_leiden:
+  min_clusters: 4
+  max_clusters: 40
+  min_cluster_size: 10            # below this: a note only (annotation merges tiny clusters)
+  min_silhouette: 0.05            # on PCA coordinates
+
+annotate_markers:
+  # every cell type with abundance "common" in the marker file must name >= 1 cluster
+  require_common_types: true
+  min_marker_separation: 0.5      # z-score units: best cluster minus mean of the others
+
+compute_pseudotime:
+  # Spearman rho between pseudotime and marker scores (from knowledge/ markers).
+  max_rho_progenitor: 0.0         # must be below: progenitor markers fall along pseudotime
+  min_rho_terminal: 0.0           # must be above: terminal markers rise along pseudotime
+
+compute_fates:
+  min_terminal_states: 2
+  # the planner's expected terminal states must each be found as a terminal state
+  require_expected_terminal: true
+  # a terminal state whose cell type has role progenitor/intermediate is an error
+  forbid_nonterminal_roles: true
+  max_mean_fate_entropy: 0.85     # normalised entropy of non-terminal cells (1 = uniform)
+
+tf_activity:
+  min_tfs_scored: 50
+
+tf_drivers:
+  min_drivers_per_fate: 3         # FDR-significant positive drivers
+  on_fail: weak                   # report a weak result instead of looping

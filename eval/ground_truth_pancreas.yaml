@@ -1,0 +1,58 @@
+# Ground truth for scoring only. The agent never reads this file.
+# References: full citations are in the project report (docs/report/). Keys used here, with
+# DOIs verified via Crossref on 2026-11-12:
+#   ahlgren1998: https://doi.org/10.1101/gad.12.12.1763  Ahlgren U. et al. (1998)
+#   bastidasponce2019: https://doi.org/10.1242/dev.173849  Bastidas-Ponce A. et al. (2019)
+#   collombat2003: https://doi.org/10.1101/gad.269003  Collombat P. et al. (2003)
+#   du2009: https://doi.org/10.2337/db08-0987  Du A. et al. (2009)
+#   gradwohl2000: https://doi.org/10.1073/pnas.97.4.1607  Gradwohl G. et al. (2000)
+#   naya1997: https://doi.org/10.1101/gad.11.18.2323  Naya F.J. et al. (1997)
+#   sosapineda1997: https://doi.org/10.1038/386399a0  Sosa-Pineda B. et al. (1997)
+#   stonge1997: https://doi.org/10.1038/387406a0  St-Onge L. et al. (1997)
+#   sussel1998: https://doi.org/10.1242/dev.125.12.2213  Sussel L. et al. (1998)
+#   zhang2005: https://doi.org/10.1128/MCB.25.12.4969-4976.2005  Zhang C. et al. (2005)
+#   zhang2014hhex: https://doi.org/10.1101/gad.235499.113  Zhang J. et al. (2014)
+dataset: pancreas
+source: bastidasponce2019
+raw_file: data/raw/pancreas.h5ad
+label_column: clusters          # .obs column in the raw file, joined by cell id
+
+# Differentiation order (Bastidas-Ponce et al. 2019; scVelo tutorial dataset).
+lineage_order:
+  - [Ductal]
+  - [Ngn3 low EP]
+  - [Ngn3 high EP]
+  - [Pre-endocrine]
+  - [Alpha, Beta, Delta, Epsilon]
+progenitor_labels: [Ductal, Ngn3 low EP]
+terminal_states: [Alpha, Beta, Delta, Epsilon]
+
+# Map from knowledge/ cell-type names to true labels (for annotation accuracy).
+label_map:
+  Ductal: [Ductal]
+  Endocrine progenitor: [Ngn3 low EP, Ngn3 high EP]
+  Pre-endocrine: [Pre-endocrine]
+  Alpha: [Alpha]
+  Beta: [Beta]
+  Delta: [Delta]
+  Epsilon: [Epsilon]
+
+# Literature driver TFs per branch. Each entry: TF symbol and reference key.
+# "common" = required for all endocrine lineages (scored against every branch).
+drivers:
+  common:
+    - {tf: Neurog3, ref: gradwohl2000, evidence: "knockout lacks all four endocrine lineages"}
+    - {tf: Neurod1, ref: naya1997, evidence: "knockout: defective endocrine differentiation"}
+    - {tf: Isl1, ref: du2009, evidence: "required for endocrine maturation and survival"}
+  Alpha:
+    - {tf: Arx, ref: collombat2003, evidence: "Arx loss: alpha cells lost; promotes alpha fate"}
+    - {tf: Pax6, ref: stonge1997, evidence: "required for glucagon-producing alpha cells"}
+  Beta:
+    - {tf: Pax4, ref: sosapineda1997, evidence: "required for beta cells; opposes Arx (collombat2003)"}
+    - {tf: Pdx1, ref: ahlgren1998, evidence: "beta-cell-specific deletion loses beta phenotype"}
+    - {tf: Nkx2-2, ref: sussel1998, evidence: "knockout arrests beta-cell differentiation"}
+    - {tf: Mafa, ref: zhang2005, evidence: "key regulator of mature beta-cell function"}
+  Delta:
+    - {tf: Hhex, ref: zhang2014hhex, evidence: "maintains delta-cell differentiation"}
+    - {tf: Pax4, ref: sosapineda1997, evidence: "knockout also lacks delta cells"}
+  Epsilon: []   # no well-established single driver TF; recall not scored for this branch

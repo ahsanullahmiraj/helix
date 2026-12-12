@@ -1,0 +1,16 @@
+# Agent-visible search terms for the literature check (extra E2), paul15 dataset.
+# For each cell type: words that name it in titles and abstracts. Basophils are
+# searched together with mast cells (shared progenitor), monocytes with macrophages.
+# `context` restricts every search to papers about development or cell identity.
+# This file holds no labels and no driver-TF lists.
+dataset: paul15
+context: [differentiation, development, commitment, fate, lineage, specification, hematopoiesis, haematopoiesis]
+cell_types:
+  Progenitor: ["myeloid progenitor", "myeloid progenitors", "hematopoietic progenitor", "hematopoietic progenitors"]
+  Granulocyte-monocyte progenitor: ["granulocyte-monocyte progenitor", "granulocyte-macrophage progenitor"]
+  Erythroid: [erythroid, erythropoiesis, erythrocyte, erythrocytes]
+  Megakaryocyte: [megakaryocyte, megakaryocytes, megakaryocytic, megakaryopoiesis]
+  Basophil: [basophil, basophils, "mast cell", "mast cells"]
+  Monocyte: [monocyte, monocytes, monocytic, macrophage, macrophages]
+  Neutrophil: [neutrophil, neutrophils, granulocyte, granulocytes, granulopoiesis]
+  Dendritic cell: ["dendritic cell", "dendritic cells"]

@@ -1,0 +1,47 @@
+{
+ "pancreas": {
+  "n_runs": 3,
+  "tasks_passed": 8,
+  "tasks": 9,
+  "passed_first_try": 7,
+  "attempts": 12,
+  "static_rejections": 0,
+  "sandbox_failures": 4,
+  "dyn_match": 1.0,
+  "spec_match": 1.0,
+  "sandbox_seconds_mean": 8.333333333333334,
+  "code_cost_usd_mean": 0.005070000000000001,
+  "run_cost_usd_mean": 0.014512666666666667,
+  "code_tokens_mean": 9982.333333333334
+ },
+ "paul15": {
+  "n_runs": 3,
+  "tasks_passed": 9,
+  "tasks": 9,
+  "passed_first_try": 6,
+  "attempts": 13,
+  "static_rejections": 0,
+  "sandbox_failures": 4,
+  "dyn_match": 1.0,
+  "spec_match": 1.0,
+  "sandbox_seconds_mean": 6.866666666666666,
+  "code_cost_usd_mean": 0.004993333333333333,
+  "run_cost_usd_mean": 0.020424,
+  "code_tokens_mean": 10494.333333333334
+ },
+ "all": {
+  "n_runs": 6,
+  "tasks_passed": 17,
+  "tasks": 18,
+  "passed_first_try": 13,
+  "attempts": 25,
+  "static_rejections": 0,
+  "sandbox_failures": 8,
+  "dyn_match": 1.0,
+  "spec_match": 1.0,
+  "sandbox_seconds_mean": 7.6000000000000005,
+  "code_cost_usd_mean": 0.005031666666666667,
+  "run_cost_usd_mean": 0.017468333333333336,
+  "code_tokens_mean": 10238.333333333334
+ }
+}

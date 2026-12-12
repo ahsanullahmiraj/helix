@@ -1,0 +1,393 @@
+{
+  "pancreas": {
+    "n_cells": 3696,
+    "fates": [
+      "Delta",
+      "Epsilon",
+      "Alpha",
+      "Beta"
+    ],
+    "agent_ranking_reproduced": true,
+    "CollecTRI": {
+      "method": "CollecTRI",
+      "n_tfs": 686,
+      "recall@10": 0.11428571428571428,
+      "recall@10_random": 0.014577259475218658,
+      "recall@25": 0.11428571428571428,
+      "recall@25_random": 0.03644314868804665,
+      "top": {
+        "Delta": [
+          "Irf5",
+          "Kdm5a",
+          "Esrrg",
+          "Bhlha15",
+          "Etv4"
+        ],
+        "Epsilon": [
+          "Irf5",
+          "Etv4",
+          "Esrrg",
+          "Rest",
+          "Jund"
+        ],
+        "Alpha": [
+          "Tcf7l2",
+          "Smarca5",
+          "Runx2",
+          "Pitx2",
+          "Arx"
+        ],
+        "Beta": [
+          "Zfp236",
+          "Klf11",
+          "Hcfc1",
+          "Mnx1",
+          "Snai1"
+        ]
+      },
+      "seconds": 4.21,
+      "literature": {
+        "mentioned": 3,
+        "no_evidence": 14,
+        "supports": 3
+      },
+      "literature_supports_share": 0.15
+    },
+    "SCENIC": {
+      "n_seeds": 3,
+      "n_tfs": 225.33333333333334,
+      "recall@10": 0.06349206349206349,
+      "recall@25": 0.09523809523809523,
+      "recall@10_random": 0.044385870586743946,
+      "recall@25_random": 0.11096467646685987,
+      "seconds": 800.4000000000001,
+      "peak_mem_gb": 5.81,
+      "median_regulon_size": 23.0,
+      "tfs_in_collectri": 212.0,
+      "target_in_collectri_mean": 0.03604161939510392,
+      "target_in_collectri_chance": 0.0037752534564830863,
+      "activity_rho_median": 0.025370565137630183,
+      "recall@25_per_seed": [
+        0.09523809523809523,
+        0.09523809523809523,
+        0.09523809523809523
+      ],
+      "top_seed0": {
+        "Delta": [
+          "Nfya",
+          "Sox9",
+          "Rest",
+          "Nfatc4",
+          "Hmga2"
+        ],
+        "Epsilon": [
+          "Tcf3",
+          "Nfatc4",
+          "Klf13",
+          "Sox10",
+          "Tcf7l1"
+        ],
+        "Alpha": [
+          "Stat1",
+          "Hes1",
+          "Rest",
+          "Ehf",
+          "Onecut1"
+        ],
+        "Beta": [
+          "Nkx6-1",
+          "Mnx1",
+          "Pdx1",
+          "Lhx1",
+          "Klf9"
+        ]
+      },
+      "regulon_tf_jaccard": 0.7223421622276583,
+      "top5_jaccard": 0.269510582010582,
+      "literature": {
+        "contradicts": 1,
+        "mentioned": 7,
+        "no_evidence": 10,
+        "supports": 2
+      },
+      "literature_supports_share": 0.1
+    },
+    "SCENIC (no motifs)": {
+      "n_seeds": 3,
+      "n_tfs": 469.0,
+      "recall@10": 0.11428571428571428,
+      "recall@25": 0.14603174603174604,
+      "recall@10_random": 0.021321961620469083,
+      "recall@25_random": 0.0533049040511727,
+      "seconds": 220.13333333333335,
+      "peak_mem_gb": 4.886666666666666,
+      "median_regulon_size": 51.0,
+      "tfs_in_collectri": 402.0,
+      "target_in_collectri_mean": 0.021782823834167325,
+      "target_in_collectri_chance": 0.0028021233351574726,
+      "activity_rho_median": 0.024101631867340084,
+      "recall@25_per_seed": [
+        0.20952380952380953,
+        0.11428571428571428,
+        0.11428571428571428
+      ],
+      "top_seed0": {
+        "Delta": [
+          "Atoh8",
+          "Tead2",
+          "Hhex",
+          "Tgif2",
+          "Tgif1"
+        ],
+        "Epsilon": [
+          "Tead2",
+          "Atoh8",
+          "Tcf3",
+          "Tgif2",
+          "Nfix"
+        ],
+        "Alpha": [
+          "Mbnl2",
+          "Pou6f2",
+          "Onecut1",
+          "Ehf",
+          "Bcl11a"
+        ],
+        "Beta": [
+          "Nkx6-1",
+          "Satb1",
+          "Mnx1",
+          "Pdx1",
+          "Mlxipl"
+        ]
+      },
+      "regulon_tf_jaccard": 1.0,
+      "top5_jaccard": 0.5228174603174603,
+      "literature": {
+        "contradicts": 1,
+        "mentioned": 3,
+        "no_evidence": 13,
+        "supports": 3
+      },
+      "literature_supports_share": 0.15
+    }
+  },
+  "paul15": {
+    "n_cells": 2730,
+    "fates": [
+      "Dendritic cell",
+      "Megakaryocyte",
+      "Basophil",
+      "Neutrophil",
+      "Erythroid",
+      "Monocyte"
+    ],
+    "agent_ranking_reproduced": true,
+    "CollecTRI": {
+      "method": "CollecTRI",
+      "n_tfs": 424,
+      "recall@10": 0.5,
+      "recall@10_random": 0.02358490566037736,
+      "recall@25": 0.5,
+      "recall@25_random": 0.0589622641509434,
+      "top": {
+        "Dendritic cell": [
+          "Hoxa7",
+          "Rarg",
+          "Irf5",
+          "Ets1",
+          "Rfxank"
+        ],
+        "Megakaryocyte": [
+          "Zic1",
+          "Fli1",
+          "Rarg",
+          "Rorc",
+          "Tcf3"
+        ],
+        "Basophil": [
+          "Rarg",
+          "Rorc",
+          "Ets1",
+          "Hoxa7",
+          "Rfxank"
+        ],
+        "Neutrophil": [
+          "Cebpe",
+          "Spi1",
+          "Cebpg",
+          "Atf6",
+          "Cebpd"
+        ],
+        "Erythroid": [
+          "Hoxb7",
+          "Zfp148",
+          "Gata1",
+          "Otx2",
+          "Klf1"
+        ],
+        "Monocyte": [
+          "Spi1",
+          "Cebpe",
+          "Cebpg",
+          "Irf5",
+          "Hmga2"
+        ]
+      },
+      "seconds": 1.7000000000000002,
+      "literature": {
+        "mentioned": 11,
+        "no_evidence": 12,
+        "supports": 7
+      },
+      "literature_supports_share": 0.23333333333333334
+    },
+    "SCENIC": {
+      "n_seeds": 3,
+      "n_tfs": 86.0,
+      "recall@10": 0.5,
+      "recall@25": 0.6666666666666666,
+      "recall@10_random": 0.11637351601336099,
+      "recall@25_random": 0.29093379003340253,
+      "seconds": 363.6666666666667,
+      "peak_mem_gb": 4.84,
+      "median_regulon_size": 67.16666666666667,
+      "tfs_in_collectri": 85.33333333333333,
+      "target_in_collectri_mean": 0.024320815271598257,
+      "target_in_collectri_chance": 0.008717803635915275,
+      "activity_rho_median": 0.12944932401417,
+      "recall@25_per_seed": [
+        0.5833333333333334,
+        0.6666666666666666,
+        0.75
+      ],
+      "top_seed0": {
+        "Dendritic cell": [
+          "Sox4",
+          "Irf1",
+          "Irf5",
+          "Rara",
+          "Etv6"
+        ],
+        "Megakaryocyte": [
+          "Gata2",
+          "Nfe2",
+          "Pbx1",
+          "Klf3",
+          "Foxn3"
+        ],
+        "Basophil": [
+          "Sox4",
+          "Ets1",
+          "Irf1",
+          "Runx1",
+          "Hoxa7"
+        ],
+        "Neutrophil": [
+          "Cebpe",
+          "Cebpa",
+          "Gfi1",
+          "Arid3a",
+          "Irf8"
+        ],
+        "Erythroid": [
+          "Gata1",
+          "Klf1",
+          "E2f4",
+          "Tcf3",
+          "Nfia"
+        ],
+        "Monocyte": [
+          "Irf8",
+          "Cebpa",
+          "Klf4",
+          "Etv6",
+          "Arid3a"
+        ]
+      },
+      "regulon_tf_jaccard": 0.8431461352657005,
+      "top5_jaccard": 0.4964726631393298,
+      "literature": {
+        "mentioned": 8,
+        "no_evidence": 7,
+        "supports": 14,
+        "unverified": 1
+      },
+      "literature_supports_share": 0.4666666666666667
+    },
+    "SCENIC (no motifs)": {
+      "n_seeds": 3,
+      "n_tfs": 131.0,
+      "recall@10": 0.5,
+      "recall@25": 0.5277777777777778,
+      "recall@10_random": 0.07633587786259542,
+      "recall@25_random": 0.19083969465648856,
+      "seconds": 84.66666666666667,
+      "peak_mem_gb": 2.1833333333333336,
+      "median_regulon_size": 51.0,
+      "tfs_in_collectri": 122.0,
+      "target_in_collectri_mean": 0.026143790849673203,
+      "target_in_collectri_chance": 0.007130268727049892,
+      "activity_rho_median": 0.12541574544953724,
+      "recall@25_per_seed": [
+        0.5,
+        0.5833333333333334,
+        0.5
+      ],
+      "top_seed0": {
+        "Dendritic cell": [
+          "Etv6",
+          "Irf8",
+          "Pou2f2",
+          "Arid5a",
+          "Foxp1"
+        ],
+        "Megakaryocyte": [
+          "Gata2",
+          "Nfe2",
+          "Runx1",
+          "Myb",
+          "Cux1"
+        ],
+        "Basophil": [
+          "Gata2",
+          "Runx1",
+          "Cux1",
+          "Nfe2",
+          "Etv6"
+        ],
+        "Neutrophil": [
+          "Cebpe",
+          "Cebpa",
+          "Gfi1",
+          "Xbp1",
+          "Nfic"
+        ],
+        "Erythroid": [
+          "Zfpm1",
+          "Gata1",
+          "Gfi1b",
+          "Nfia",
+          "Klf1"
+        ],
+        "Monocyte": [
+          "Irf8",
+          "Pou2f2",
+          "Cebpa",
+          "Xbp1",
+          "Cebpe"
+        ]
+      },
+      "regulon_tf_jaccard": 1.0,
+      "top5_jaccard": 0.6329365079365079,
+      "literature": {
+        "contradicts": 2,
+        "mentioned": 8,
+        "no_evidence": 3,
+        "supports": 16,
+        "unverified": 1
+      },
+      "literature_supports_share": 0.5333333333333333
+    }
+  }
+}

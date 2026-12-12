@@ -1,0 +1,16 @@
+fate_a,fate_b,branch_cell_type,shared_prob,branch_pseudotime
+Neutrophil,Monocyte,Monocyte,0.368,0.493
+Basophil,Neutrophil,Basophil,0.1383,0.245
+Basophil,Monocyte,Basophil,0.128,0.245
+Megakaryocyte,Monocyte,Megakaryocyte,0.1186,0.147
+Megakaryocyte,Neutrophil,Megakaryocyte,0.1139,0.147
+Megakaryocyte,Erythroid,Megakaryocyte,0.0801,0.147
+Basophil,Erythroid,Progenitor,0.0754,0.154
+Erythroid,Monocyte,Megakaryocyte,0.0656,0.147
+Neutrophil,Erythroid,Megakaryocyte,0.0645,0.147
+Megakaryocyte,Basophil,Progenitor,0.0473,0.154
+Dendritic cell,Monocyte,Progenitor,0.0441,0.154
+Dendritic cell,Neutrophil,Progenitor,0.044,0.154
+Dendritic cell,Basophil,Progenitor,0.0372,0.154
+Dendritic cell,Megakaryocyte,Progenitor,0.0299,0.154
+Dendritic cell,Erythroid,Progenitor,0.0276,0.154
