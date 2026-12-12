@@ -7,6 +7,9 @@ bioinformatics tools, checks each result with deterministic criteria, and re-run
 steps with new parameters when a check fails. That self-correcting loop is the core
 of the project.
 
+I named this project **HELIX**. The report and the documentation call it by its descriptive
+name, GRN-Trajectory Agent.
+
 Built for Homework 3 ("Design your own agentic system") of Computational Social
 Science, NWPU, 2026. Author: Miraj Ahsan Ullah.
 
