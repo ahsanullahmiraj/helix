@@ -1,8 +1,8 @@
 # Create:  conda env create -f environment.yml
-# Update:  conda env update -n grnagent -f environment.yml
+# Update:  conda env update -n helix -f environment.yml
 # Versions are the set that resolved and passed the smoke test on 2026-11-12.
 # requirements.txt holds the full list including transitive packages.
-name: grnagent
+name: helix
 channels:
   - conda-forge
   - nodefaults

@@ -48,7 +48,7 @@ or 3B, see "Local models" below).
 
 ```bash
 conda env create -f environment.yml
-conda activate grnagent
+conda activate helix
 cp .env.example .env            # then put your DEEPSEEK_API_KEY in .env
 python scripts/00_check_env.py  # imports, RAM, DeepSeek function calling, CollecTRI cache
 python scripts/01_download_data.py

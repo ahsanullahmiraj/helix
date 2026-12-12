@@ -92,7 +92,7 @@ Run these from the project folder:
 
 ```bash
 conda env create -f environment.yml
-conda activate grnagent
+conda activate helix
 cp .env.example .env              # then open .env and paste your API key
 python scripts/00_check_env.py    # checks packages, memory, API key and data
 python scripts/01_download_data.py
