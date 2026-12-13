@@ -6,7 +6,7 @@ Writes to results/cytoscape/<run_id>/:
   edges.csv         edge table: source, target, weight (+1 activation, -1 repression)
 
 Usage:
-    python scripts/06_export_cytoscape.py                 # latest completed agent run
+    python scripts/06_export_cytoscape.py                 # latest completed run
     python scripts/06_export_cytoscape.py --run <run_id>
 """
 

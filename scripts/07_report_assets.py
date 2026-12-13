@@ -1,8 +1,10 @@
-"""Collect everything the report-writing session needs into results/report_assets/.
+"""Collect everything the report needs into results/report_assets/.
 
 Run after 05_make_figures.py. Copies figures (PNG + PDF), tables (CSV + LaTeX),
-numbers.json, two complete example run folders, and Markdown excerpts of three
-evaluator episodes (two recoveries and one failure) taken from trace.jsonl.
+numbers.json, two example run folders (without the SQLite checkpoint), and Markdown
+excerpts of three evaluator episodes (two recoveries and one failure) taken from
+trace.jsonl. Also copies the reproducibility check and the results of the extras E2-E5
+(literature, scenic, counterfactual, code_analyst) if they exist.
 
 Usage:
     python scripts/07_report_assets.py

@@ -13,8 +13,8 @@ check after the allowed retries is stored as "unverified".
 
 Network access goes through `PubMed`, which caches every response under
 data/pubmed_cache/ (re-runs, tests and replays then work offline) and keeps to NCBI's
-limit of 3 requests per second without an API key. Only gene and cell-type words are
-sent to NCBI.
+limit of 3 requests per second without an API key. Only gene names, the organism,
+cell-type words and the general context words are sent to NCBI.
 """
 
 from __future__ import annotations

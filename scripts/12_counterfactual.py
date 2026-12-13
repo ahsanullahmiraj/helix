@@ -71,7 +71,7 @@ SOURCE_RUNS = {  # clean C3 experiment runs
 }
 DOWNSTREAM = ["compute_fates", "find_branch_points", "tf_drivers", "grn_centrality"]
 K = 10
-COLORS = {"original": "#2a78d6", "A": "#eb6834", "B": "#1baf7a"}  # dataviz palette slots 1-3
+COLORS = {"original": "#2a78d6", "A": "#eb6834", "B": "#1baf7a"}
 
 
 # ---- helpers (pure, unit-tested) -------------------------------------------------------

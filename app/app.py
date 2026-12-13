@@ -4,7 +4,8 @@ Usage:
     python app/app.py            # then open http://127.0.0.1:7860
 
 Two modes:
-- Live: real DeepSeek calls (needs DEEPSEEK_API_KEY in .env).
+- Live: real LLM calls, with DeepSeek (needs DEEPSEEK_API_KEY in .env) or a local
+  Qwen model served by Ollama.
 - Replay: re-runs a recorded run with its saved LLM responses (no API, works offline).
 """
 
@@ -144,7 +145,7 @@ def network_svg(size: int = 520, n_nodes: int = 34, link: float = 125.0) -> str:
 
 
 # Dark navy page with a faint gene-network pattern. Inputs, status and results sit on
-# separate white cards so the trace table keeps its light-theme colours.
+# separate frosted-glass cards with light text.
 BACKGROUND_CSS = f"""
 body, gradio-app, .gradio-container {{background-color: #030b1d !important;}}
 body {{
@@ -234,9 +235,8 @@ gradio-app, .gradio-container {{background: transparent !important;}}
   backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
 }}
 #controls input, #controls textarea {{color: #f1f5f9 !important;}}
-/* dropdown lists stay solid so the choices are readable */
-/* Dropdown lists (Gradio 6: div.options > ul.option-list > li.item) stay solid and
-   dark so the choices are readable */
+/* Dropdown lists (Gradio 6: div.options > ul.option-list > li.item): dark, blurred
+   glass so the choices stay readable over the page */
 #controls div.options {{
   background: rgba(15, 23, 42, 0.55) !important; color: #f1f5f9 !important;
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
@@ -324,8 +324,8 @@ gradio-app, .gradio-container {{background: transparent !important;}}
 }}
 footer {{display: none !important;}}
 """
-# Optional looping background video (gitignored). Without it the network pattern above
-# is the background.
+# Optional looping background video (not in the repository). Without it the network
+# pattern above is the background.
 ASSETS_DIR = Path(__file__).resolve().parent / "assets"
 BACKGROUND_VIDEO = ASSETS_DIR / "background.mp4"
 
@@ -364,8 +364,8 @@ def font_url(name: str) -> str:
     return f"/gradio_api/file={FONTS_DIR / name}"
 
 
-# Title block in the style of the slides: Playfair Display, white, left-aligned, italic
-# subtitle, thin light-blue rule as wide as the left panel. The font is served locally
+# Title block: white wordmark, thin light-blue vertical rule and italic subtitle, all in
+# Playfair Display, as one centred group shifted to the left. The font is served locally
 # so the page does not depend on Google Fonts. Gradio's orange accent becomes light blue.
 TITLE_CSS = f"""
 @font-face {{

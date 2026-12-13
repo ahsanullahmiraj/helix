@@ -2,7 +2,7 @@
 
 Reads a run folder (tables/cells.csv, tables/tf_drivers*.csv, run_meta.json,
 trace.jsonl) and eval/ground_truth_<dataset>.yaml, and returns one flat dict of
-metrics. Outcome metrics use ground truth; process metrics use the trace only.
+metrics. Outcome metrics use ground truth; process metrics use the trace and run_meta.
 """
 
 from __future__ import annotations

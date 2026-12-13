@@ -105,7 +105,7 @@ def compute_fates(ctx: RunContext, p: FateParams) -> ToolResult:
         solver="direct", use_petsc=False, n_jobs=1, show_progress_bar=False
     )
     fp = g.fate_probabilities
-    # Merged states are named "A_1 or A_2" by CellRank; name them by their cell type.
+    # CellRank names merged states "A_1, A_2" (or "A_1 or A_2"); use their cell type instead.
     names = [
         _base_name(re.split(r",| or ", str(n))[0].strip()) if p.terminal_states else str(n)
         for n in fp.names

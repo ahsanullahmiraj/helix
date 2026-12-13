@@ -12,7 +12,8 @@ agreement; driver recall@10/25 against eval/ ground truth; literature support of
 top-5 drivers per fate (E2 labels, reused from results/literature/pairs.csv where the
 pair was already checked); run-to-run stability over GRNBoost2 seeds; runtime and
 memory. Writes results/scenic/{summary.md,numbers.json,top_drivers.csv,
-scenic_vs_collectri.png}.
+scenic_vs_collectri.png/.pdf}, and literature_labels.csv plus the LLM logs when new pairs
+are checked.
 
 Usage:
     python scripts/11_scenic_compare.py                 # all datasets/variants found

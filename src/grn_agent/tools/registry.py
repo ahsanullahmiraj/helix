@@ -40,7 +40,7 @@ class ToolSpec:
     description: str
 
     def json_schema(self) -> dict[str, Any]:
-        """OpenAI-style function schema for LLM function calling (Phase 2)."""
+        """OpenAI-style function schema for LLM function calling."""
         return {
             "type": "function",
             "function": {

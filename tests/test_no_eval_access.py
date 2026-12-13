@@ -1,4 +1,4 @@
-"""Hard rule 2: no module under src/grn_agent/ may import or open anything in eval/."""
+"""No module under src/grn_agent/ may import or open anything in eval/."""
 
 from __future__ import annotations
 

@@ -1,7 +1,7 @@
 """Single entry point for all LLM calls.
 
 Three implementations share one interface (`BaseLLM`):
-- `DeepSeekLLM`: real calls through langchain-openai (OpenAI-compatible endpoint,
+- `ChatLLM`: real calls through langchain-openai (OpenAI-compatible endpoint,
   so a local Ollama server can be used by changing base URL and model);
 - `ReplayLLM`: replays the responses recorded in an earlier run's llm_calls.jsonl;
 - `FakeLLM` (tests): returns scripted responses from per-node policy functions.

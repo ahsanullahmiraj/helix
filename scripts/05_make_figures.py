@@ -6,7 +6,7 @@ run with eval/metrics.py, and writes to results/:
   main_table.csv/.tex  mean (sd) per dataset x scenario x condition
   fault_table.csv/.tex detection and recovery per fault scenario
   numbers.json         every number the report quotes
-  figures/             outcomes.{png,pdf}, faults.{png,pdf}, cost.{png,pdf}
+  figures/             outcomes, faults, cost (.png and .pdf); local_llm if C4/C5 were run
 
 Usage:
     python scripts/05_make_figures.py
@@ -36,8 +36,7 @@ RUNS = ROOT / "runs"
 INDEX = RESULTS / "experiments" / "index.csv"
 FIG = RESULTS / "figures"
 
-# Categorical slots 1-3 of the dataviz reference palette (validated all-pairs, light mode).
-# Slots 1-5 of the dataviz reference palette (validated: adjacent pairs, light mode).
+# One fixed colour per condition, the same in every figure.
 COLORS = {"C1": "#2a78d6", "C2": "#eb6834", "C3": "#1baf7a", "C4": "#eda100", "C5": "#e87ba4"}
 NAMES = {
     "C1": "C1 fixed pipeline",

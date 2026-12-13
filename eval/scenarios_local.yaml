@@ -1,6 +1,7 @@
 # Extra E1: the full agent with local models served by Ollama.
 # Run with: python scripts/04_run_experiments.py --config eval/scenarios_local.yaml
-# Results join the main matrix (same index), so 05_make_figures.py shows C1-C5 together.
+# Results join the main matrix (same index): the tables of 05_make_figures.py list C1-C5,
+# the main figures show C1-C3, and the local_llm figure compares C3 with C4 and C5.
 datasets: [pancreas, paul15]
 scenarios: [clean, wrong_root, bad_resolution, harsh_qc]
 conditions:

@@ -14,7 +14,8 @@ Per seed, in data/scenic/<dataset>/seed<k>/:
                          databases), or with --no-motifs the GRNBoost2 top-50 targets per
                          TF that correlate positively (no motif evidence)
     aucell.csv.gz        regulon activity per cell (AUCell)
-    timing.json          seconds per step and peak memory (this process + workers)
+    timing_grn.json      GRNBoost2 seconds and peak memory (stage grn)
+    timing.json          regulon and AUCell seconds and peak memory (this process + workers)
 With --no-motifs the files are regulons_nomotif.json, aucell_nomotif.csv.gz and
 timing_nomotif.json, so both variants can exist side by side.
 

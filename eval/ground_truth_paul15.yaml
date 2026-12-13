@@ -32,7 +32,7 @@ label_map:
   Monocyte: [14Mo, 15Mo]
   Neutrophil: [16Neu, 17Neu]
   Dendritic cell: [11DC]
-  # 18Eos and 19Lymph have no knowledge/ type; they count as unmatched.
+  # 18Eos and 19Lymph have no knowledge/ type; annotation accuracy leaves them out.
 
 drivers:
   Erythroid:

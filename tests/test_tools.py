@@ -107,7 +107,7 @@ def test_deterministic(pancreas_run, pancreas_run_repeat):
 
 
 def test_wrong_root_reverses_direction(pancreas_run):
-    """DPT from a terminal type must give a reversed trajectory (Phase 2 fault scenario)."""
+    """DPT from a terminal type must give a reversed trajectory (the wrong_root fault)."""
     ctx, _ = pancreas_run
     good = run_tool(ctx, "compute_pseudotime", {"method": "dpt", "root": "Ductal"}).summary
     bad = run_tool(ctx, "compute_pseudotime", {"method": "dpt", "root": "Beta"}).summary

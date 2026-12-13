@@ -6,7 +6,7 @@ table, and writes what pySCENIC and the comparison need to data/scenic/<dataset>
 
     expr_lognorm.npz   cells x genes, log-normalised (same matrix decoupler used)
     genes.txt cells.txt hvg.txt
-    obs.csv            cell type, pseudotime, terminal state, fate probabilities
+    obs.csv            cell type, pseudotime, fate probabilities
     collectri_activity.npz + collectri_tfs.txt   decoupler ULM activity (cells x TFs)
     meta.json          source run, sizes, CollecTRI step runtime
 
